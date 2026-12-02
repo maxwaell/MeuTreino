@@ -57,7 +57,6 @@ textarea.inp{height:70px;padding:8px 10px;resize:vertical}
 .f .full{grid-column:1/-1}
 .f label{font-size:12px;color:var(--mute);font-weight:600;display:block;margin:10px 0 4px}
 .x{border:0;background:var(--surface2);width:32px;height:32px;border-radius:50%;font-size:18px;line-height:1;flex:none;padding:0}
-/* Início */
 .hero{border-radius:20px;padding:16px;color:#fff;background:linear-gradient(135deg,var(--c1,#1d6fe0),var(--c2,#0b3f8a));margin-top:12px;position:relative;overflow:hidden}
 .hero .hl{font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;opacity:.85}
 .hero .ht{font:700 32px/1 'Barlow Condensed',sans-serif;margin-top:4px;max-width:64%}
@@ -94,7 +93,6 @@ textarea.inp{height:70px;padding:8px 10px;resize:vertical}
 .evo{display:grid;grid-template-columns:1fr auto auto;gap:4px 10px;font-size:14px;align-items:center}
 .evo .bar{grid-column:1/-1;height:5px;border-radius:3px;background:var(--surface2);overflow:hidden;margin-bottom:6px}
 .evo .bar i{display:block;height:100%;background:var(--ok)}
-/* Calendário */
 .mhead{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .mhead h1{font-size:36px}
 .dow,.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
@@ -139,7 +137,6 @@ textarea.inp{height:70px;padding:8px 10px;resize:vertical}
 .ptxt{font-size:14px;font-weight:600;min-width:52px;text-align:right}
 .item{margin-top:9px;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .item.done{border-color:var(--c)}
-.item.warm{border-style:dashed}
 .ih{display:grid;grid-template-columns:52px 1fr 36px;align-items:center}
 .chk{width:34px;height:34px;margin:0 0 0 12px;border-radius:50%;border:2px solid var(--c);background:transparent;display:grid;place-items:center;padding:0}
 .chk svg{width:18px;height:18px;opacity:0}
@@ -154,7 +151,6 @@ textarea.inp{height:70px;padding:8px 10px;resize:vertical}
 .chev{width:20px;height:20px;justify-self:center;transition:transform .15s;color:var(--mute)}
 .item.open .chev{transform:rotate(180deg)}
 .xp{padding:4px 12px 14px;border-top:1px solid var(--line)}
-/* Detalhes do exercício (Imagem / Músculo / Descrição) */
 .xseg{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:10px}
 .xseg button{border:0;border-left:1px solid var(--line);background:var(--surface);padding:7px 2px;font-size:13.5px;font-weight:600;color:var(--mute)}
 .xseg button:first-child{border-left:0}
@@ -185,13 +181,11 @@ input::placeholder,textarea::placeholder{color:var(--mute);opacity:.55;font-weig
 .rpe button.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .stag{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-left:4px solid var(--c);background:var(--surface);border-radius:10px;padding:5px 5px 5px 9px;font-size:13.5px;font-weight:600;margin:6px 6px 0 0}
 .stag button{border:0;background:var(--surface2);width:24px;height:24px;border-radius:50%;padding:0;line-height:1}
-/* animação e mapa muscular */
 .anim{width:100%;height:auto;display:block}
 .mm{width:100%;height:auto;display:block}
 .mm .bb{fill:var(--surface);stroke:var(--mute);stroke-width:.9}
 .mm .rg{stroke:rgba(0,0,0,.18);stroke-width:.5}
 .mm text{font:600 9px 'Barlow',sans-serif;fill:var(--mute)}
-/* cronômetro */
 #timer{position:fixed;left:0;right:0;bottom:calc(64px + env(safe-area-inset-bottom,0px));z-index:6;padding:0 10px}
 #timer[hidden]{display:none}
 .tmc{max-width:460px;margin:0 auto;background:var(--ink);color:var(--bg);border-radius:18px;padding:10px 12px;display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25)}
@@ -202,7 +196,6 @@ input::placeholder,textarea::placeholder{color:var(--mute);opacity:.55;font-weig
 .tmc .tbtn{display:flex;gap:5px}
 .tmc .tbtn button{border:0;border-radius:10px;background:rgba(127,127,127,.28);color:inherit;font-weight:700;height:38px;min-width:40px;padding:0 8px;font-size:14px}
 .tmc.end{background:var(--ok);color:#fff}
-/* plano e biblioteca */
 .libres{max-height:440px;overflow-y:auto;margin-top:6px}
 .lr{border-top:1px solid var(--line)}
 .lr:first-child{border-top:0}
@@ -233,7 +226,6 @@ table.mt td{text-align:right;padding:8px 6px;border-top:1px solid var(--line)}
 .mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 8px}
 .mgrid label{font-size:12px;color:var(--mute);font-weight:600;display:block;margin:10px 0 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .chart{width:100%;height:auto;display:block;margin-top:8px}
-/* conta */
 .auth{max-width:420px;margin:3vh auto 0}
 .auth .lead{color:var(--mute);margin:10px 0 4px}
 .wide{width:100%;height:50px;font-size:16px;margin-top:16px}
@@ -269,7 +261,7 @@ table.mt td{text-align:right;padding:8px 6px;border-top:1px solid var(--line)}
 'use strict';
 /* ===================== BÁSICO ===================== */
 const API_URL = 'https://script.google.com/macros/s/AKfycbyo0VMkQCkkKyp94dO8CkvIepAGG5C1QKqn6r9jNuDFMLLAss7Aje78MnRq4vuwSSDI/exec';
-const KEY = 'meu-treino-v2', SESSION_KEY = 'meu-treino-sessao', FICHA_VER = 11;
+const KEY = 'meu-treino-v2', SESSION_KEY = 'meu-treino-sessao', FICHA_VER = 13;
 const pad = n => String(n).padStart(2,'0');
 const toK = d => d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
 const parseK = k => { const a = String(k).split('-').map(Number); return new Date(a[0], a[1]-1, a[2]); };
@@ -290,6 +282,10 @@ const fmtDT = v => { if (!v) return '—'; const d = new Date(v); return pad(d.g
 const norm = s => String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();
 const restTxt = s => { s = +s || 0; return s >= 60 ? (s % 60 ? Math.floor(s/60)+'min'+pad(s%60) : (s/60)+' min') : s+' s'; };
 const mmss = s => Math.floor(s/60)+':'+pad(Math.max(0,s)%60);
+const monthKey = k => String(k).slice(0,7);
+const monthEnd = ym => { const [y,m] = ym.split('-').map(Number); return ym+'-'+pad(new Date(y, m, 0).getDate()); };
+const monthName = ym => { const [y,m] = ym.split('-').map(Number); return MONTH[m-1]+' '+y; };
+const nextYM = ym => { const [y,m] = ym.split('-').map(Number); return m === 12 ? (y+1)+'-01' : y+'-'+pad(m+1); };
 const CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 const CHEV = '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>';
 
@@ -327,8 +323,8 @@ L('Puxada alta frente|Puxada alta aberta pronada|Puxada alta pronada|Barra fixa'
 L('Puxada alta fechada neutra|Puxada triângulo|Puxada supinada','pulldown',['dorsal'],['biceps','trapezio'],'Pegada fechada: amplitude maior e mais trabalho na parte baixa do dorsal.');
 L('Remada baixa|Remada baixa pronada na máquina|Remada máquina','row',['trapezio','dorsal'],['biceps','ombroPost'],'Tronco firme; puxe até o abdômen e aperte as escápulas no final. Dá espessura às costas.');
 L('Remada curvada|Remada unilateral com halter','bentrow',['dorsal','trapezio'],['biceps','lombar'],'Tronco inclinado e firme; puxe em direção ao umbigo sem dar tranco.');
-L('Pulldown|Pulldown braços estendidos','pullover',['dorsal'],['triceps'],'Braços quase estendidos; leve a corda da altura da cabeça até as coxas, sentindo o dorsal.');
-L('Hiperextensão lombar','hyperext',['lombar'],['gluteo','posterior'],'Suba até alinhar o tronco com as pernas, sem jogar a cabeça para trás.');
+L('Pulldown|Pulldown na polia|Pulldown braços estendidos','pullover',['dorsal'],['triceps'],'Braços quase estendidos; leve a corda da altura da cabeça até as coxas, sentindo o dorsal.');
+L('Hiperextensão lombar|Banco romano','hyperext',['lombar'],['gluteo','posterior'],'Apoie o quadril no banco e suba até alinhar o tronco com as pernas, sem jogar a cabeça para trás.');
 L('Rotação externa na polia','extrot',['manguito'],['ombroPost'],'Cotovelo colado ao corpo a 90°; gire o antebraço para fora sem mover o cotovelo. Protege o ombro.');
 L('Crucifixo inverso na máquina|Crucifixo inverso','revfly',['ombroPost'],['trapezio'],'Abra os braços para trás sem encolher os ombros. Ombro de trás cheio completa o V.');
 L('Desenvolvimento|Desenvolvimento com halteres|Desenvolvimento máquina','press',['ombro'],['triceps','trapezio'],'Suba até quase estender os braços, sem arquear a lombar.');
@@ -336,66 +332,53 @@ L('Elevação lateral com halteres|Elevação lateral na polia|Elevação latera
 L('Elevação frontal','frontraise',['ombro'],['peitoSup'],'Suba até a altura dos olhos, sem balançar o tronco.');
 L('Face pull na polia','facepull',['ombroPost','trapezio'],['manguito'],'Puxe a corda na altura do rosto, abrindo as mãos para os lados.');
 L('Supino reto com halteres|Supino reto com barra|Supino reto máquina|Supino reto','bench',['peito'],['triceps','ombro'],'Escápulas encaixadas; desça até o peito e empurre sem tirar o quadril do banco.');
-L('Supino inclinado com halteres|Supino inclinado na barra guiada|Supino inclinado máquina','benchinc',['peitoSup'],['ombro','triceps'],'Banco a 30°: foco no peitoral superior, que dá volume ao "peitão".');
-L('Voador|Crucifixo máquina','fly',['peito'],['ombro'],'Cotovelos levemente flexionados; feche à frente do peito e aperte por 1 s.');
-L('Cross over|Cross-over de baixo para cima|Cross-over na polia','fly',['peito','peitoSup'],['ombro'],'Cruze as mãos à frente do peito e segure 1 s no aperto. De baixo para cima foca a parte superior.');
+L('Supino inclinado com halteres|Supino inclinado no Smith|Supino inclinado na barra guiada|Supino inclinado máquina','benchinc',['peitoSup'],['ombro','triceps'],'Banco a 30°: foco no peitoral superior, que dá volume ao "peitão".');
+L('Voador|Voador (crucifixo máquina)|Crucifixo máquina','fly',['peito'],['ombro'],'Cotovelos levemente flexionados; feche à frente do peito e aperte por 1 s.');
+L('Cross over|Cross over (crucifixo na polia)|Cross-over de baixo para cima|Cross-over na polia','fly',['peito','peitoSup'],['ombro'],'Cruze as mãos à frente do peito e segure 1 s no aperto. De baixo para cima foca a parte superior.');
 L('Crucifixo inclinado','flybench',['peitoSup'],['ombro'],'Abra até sentir o alongamento do peito e feche em arco, como se abraçasse uma árvore.');
 L('Flexão de braço','pushup',['peito'],['triceps','ombro','abdomen'],'Corpo em prancha, cotovelos a 45°; o peito quase toca o chão.');
 L('Rosca direta na barra W|Rosca direta com halteres|Rosca direta|Rosca alternada','curl',['biceps'],['braquial'],'Cotovelos parados ao lado do corpo; suba sem balançar e desça devagar.');
 L('Rosca com halteres no banco inclinado|Rosca inclinada com halteres','curlinc',['biceps'],['braquial'],'Banco a 45–60°: o braço fica atrás do corpo e alonga a cabeça longa do bíceps.');
 L('Rosca Scott unilateral na máquina|Rosca Scott','curlscott',['biceps'],['braquial'],'Braço apoiado: sem roubo. Desça até quase estender.');
-L('Rosca martelo|Rosca martelo com corda na polia','curl',['braquial'],['biceps'],'Pegada neutra: trabalha braquial e antebraço e deixa o braço mais grosso de lado.');
-L('Tríceps testa','skull',['triceps'],[],'Cotovelos apontados para o teto; desça a barra até a testa e estenda.');
-L('Tríceps corda|Tríceps com barra na polia alta|Tríceps unilateral na máquina|Tríceps polia','pushdown',['triceps'],[],'Cotovelos colados ao corpo; estenda totalmente. Na corda, abra as mãos no final.');
+L('Rosca martelo|Rosca martelo com halteres|Rosca martelo com corda na polia','curl',['braquial'],['biceps'],'Pegada neutra: trabalha braquial e antebraço e deixa o braço mais grosso de lado.');
+L('Tríceps testa|Tríceps Carter','skull',['triceps'],[],'Cotovelos apontados para o teto e parados; desça o peso em direção à testa/peito e estenda. Na versão Carter, cotovelos um pouco à frente e abertos.');
+L('Tríceps corda|Tríceps com barra na polia alta|Tríceps unilateral na máquina|Tríceps polia|Tríceps pulley barra reta','pushdown',['triceps'],[],'Cotovelos colados ao corpo; estenda totalmente. Na corda, abra as mãos no final.');
 L('Tríceps na barra paralela','dips',['triceps'],['peito','ombro'],'Tronco reto foca o tríceps; desça até os cotovelos formarem 90°.');
 L('Tríceps francês lateral com halter|Tríceps francês','french',['triceps'],[],'Cotovelo apontado para cima; desça o halter atrás da cabeça. Alonga a cabeça longa do tríceps.');
-L('Agachamento livre (peso corporal)|Agachamento livre|Agachamento hack','squat',['quadriceps','gluteo'],['adutor','posterior'],'Joelhos na direção dos pés; desça com o peito aberto até a coxa ficar paralela ao chão.');
-L('Agachamento sumô (kettlebell)','squatkb',['gluteo','adutor'],['quadriceps'],'Pés afastados e apontados para fora; desça o peso entre as pernas.');
+L('Agachamento livre (peso corporal)|Agachamento livre|Agachamento hack|Agachamento no Smith','squat',['quadriceps','gluteo'],['adutor','posterior'],'Joelhos na direção dos pés; desça com o peito aberto até a coxa ficar paralela ao chão.');
+L('Agachamento sumô (kettlebell)|Agachamento sumô com kettlebell','squatkb',['gluteo','adutor'],['quadriceps'],'Pés afastados e apontados para fora; desça o peso entre as pernas.');
 L('Mesa flexora','legcurl',['posterior'],['panturrilha'],'Quadril colado no banco; flexione até perto do glúteo e desça devagar.');
 L('Cadeira flexora','seatedcurl',['posterior'],[],'Puxe o rolo para baixo e para trás e segure 1 s no final.');
 L('Stiff|Stiff com halteres','hinge',['posterior','gluteo'],['lombar'],'Joelhos levemente flexionados; leve o quadril para trás com a coluna reta até sentir o posterior.');
 L('Cadeira abdutora|Abdutora','abduction',['gluteoMed'],['gluteo'],'Abra as pernas e segure 1 s. Glúteo médio deixa o bumbum mais redondo.');
-L('Gêmeos em pé|Panturrilha em pé|Panturrilha na máquina|Panturrilha sentada','calf',['panturrilha'],[],'Suba na ponta dos pés, segure 1 s e desça até alongar bem.');
+L('Cadeira adutora|Adutora','adduction',['adutor'],[],'Feche as pernas devagar e segure 1 s; volte controlando, sem deixar o peso bater.');
+L('Gêmeos em pé|Panturrilha em pé|Panturrilha na máquina|Panturrilha sentada|Panturrilha sentado na máquina','calf',['panturrilha'],[],'Suba na ponta dos pés, segure 1 s e desça até alongar bem.');
 L('Levantamento terra sumô','deadlift',['gluteo','posterior'],['quadriceps','adutor','lombar'],'Pés afastados, barra perto das canelas; empurre o chão e estenda o quadril apertando o glúteo.');
 L('Elevação pélvica|Elevação pélvica na máquina','hipthrust',['gluteo'],['posterior'],'Suba o quadril até alinhar o tronco. Na última repetição de cada série, segure 20 s no topo.');
-L('Búlgaro com peso|Agachamento búlgaro','bulgarian',['quadriceps','gluteo'],['adutor'],'Pé de trás no banco; tronco levemente inclinado à frente foca o glúteo.');
-L('Leg press 45°','legpress',['quadriceps','gluteo'],['adutor'],'Pés altos e afastados focam o glúteo; não tire o quadril do banco.');
-L('Step-up no Smith','stepup',['gluteo','quadriceps'],[],'Suba no banco empurrando com a perna da frente, sem impulso da perna de trás. ("Setup no Smith" da sua lista.)');
+L('Búlgaro com halteres|Búlgaro com peso|Agachamento búlgaro','bulgarian',['quadriceps','gluteo'],['adutor'],'Pé de trás no banco; tronco levemente inclinado à frente foca o glúteo.');
+L('Leg press 45°|Leg press horizontal','legpress',['quadriceps','gluteo'],['adutor'],'Pés altos e afastados focam o glúteo; não tire o quadril do banco.');
+L('Step-up no Smith','stepup',['gluteo','quadriceps'],[],'Suba no banco empurrando com a perna da frente, sem impulso da perna de trás.');
 L('Recuo bilateral ou unilateral','lunge',['gluteo','quadriceps'],['adutor'],'Passo para trás e desça até o joelho de trás quase tocar o chão.');
 L('Glúteo na polia','kickback',['gluteo'],['posterior'],'Leve a perna para trás sem arquear a lombar; aperte o glúteo no final.');
 L('Cadeira extensora','legext',['quadriceps'],[],'Estenda totalmente, segure 1 s e desça devagar.');
-L('Abdominal na polia|Crunch máquina','crunch',['abdomen'],['obliquo'],'Enrole a coluna levando as costelas em direção ao quadril. Carga e progressão marcam os gomos.');
+L('Abdominal na polia|Abdominal na corda|Crunch máquina','crunch',['abdomen'],['obliquo'],'Enrole a coluna levando as costelas em direção ao quadril. Carga e progressão marcam os gomos.');
+L('Abdominal infra no chão','crunch',['abdomen'],['obliquo'],'Deitado, suba as pernas e tire o quadril do chão, sem embalo. Trabalha a parte baixa do abdômen.');
 L('Elevação de pernas na barra','legraise',['abdomen'],['obliquo'],'Suba as pernas sem balançar; enrole o quadril no final.');
 L('Prancha','plank',['abdomen'],['obliquo','ombro'],'Corpo alinhado da cabeça aos pés; contraia abdômen e glúteos.');
 L('Gato-vaca','catcow',['lombar'],['abdomen'],'Alterne arredondar e arquear a coluna devagar, acompanhando a respiração.');
-L('Rotação torácica em quadrupedia','thoracic',['trapezio'],['obliquo'],'Mão na nuca; gire o tronco abrindo o cotovelo em direção ao teto.');
-L('Prancha com toque no ombro','plank',['abdomen','obliquo'],['ombro'],'Prancha alta; toque o ombro oposto sem girar o quadril.');
-L("World's greatest stretch",'wgs',['quadriceps','gluteo'],['trapezio','posterior'],'Afundo com a mão no chão; gire o tronco levando o braço para o teto.');
-L('Mobilidade 90/90 de quadril','ninety',['gluteo','gluteoMed'],['adutor'],'Sentado com as pernas em 90/90, incline o tronco sobre a perna da frente e troque de lado.');
 L('Ponte de glúteo','bridge',['gluteo'],['posterior'],'Deitado, suba o quadril apertando o glúteo e desça devagar.');
-L('Hidrante em quadrupedia','hydrant',['gluteoMed'],['gluteo'],'Em quatro apoios, abra o joelho para o lado sem girar o tronco.');
-L('Posterior deitado dinâmico','hamswing',['posterior'],[],'Deitado, eleve a perna estendida até sentir o posterior e desça. Movimento controlado, sem segurar.');
-L('Abertura torácica deitado','openbook',['peito','trapezio'],['obliquo'],'Deitado de lado, joelhos dobrados; abra o braço de cima até o outro lado, girando o tronco.');
-L('Anjo no solo','angel',['trapezio','ombroPost'],['manguito'],'Deitado de barriga para cima, deslize os braços no chão de baixo para cima, como um anjo na neve.');
-L('Afundo com alongamento de iliopsoas','lunge',['quadriceps'],['gluteo'],'Joelho de trás no chão; leve o quadril à frente até alongar a frente do quadril.');
-L('Mobilidade de tornozelo ajoelhado','ankle',['panturrilha'],[],'Meio ajoelhado, leve o joelho da frente além dos dedos sem tirar o calcanhar do chão.');
-L('Postura da criança','child',['lombar','dorsal'],[],'Sente nos calcanhares e estenda os braços à frente, soltando as costas.');
-L('Tríceps pulley barra reta','pushdown',['triceps'],[],'Cotovelos colados ao corpo; estenda totalmente sem mexer os ombros.');
-L('Abdominal na corda','crunch',['abdomen'],['obliquo'],'Ajoelhado de frente para a polia; enrole a coluna levando os cotovelos em direção ao quadril.');
-L('Abdominal infra no chão','crunch',['abdomen'],['obliquo'],'Deitado, suba as pernas e tire o quadril do chão, sem embalo. Trabalha a parte baixa do abdômen.');
-L('Agachamento no Smith','squat',['quadriceps','gluteo'],['adutor','posterior'],'Barra guiada nas costas, pés um pouco à frente; desça até a coxa ficar paralela ao chão.');
-L('Corrida','run',['panturrilha','quadriceps'],['posterior','gluteo'],'Ritmo confortável: dá para conversar.');
+L('Corrida|Esteira','run',['panturrilha','quadriceps'],['posterior','gluteo'],'Ritmo confortável: dá para conversar.');
 L('Natação','swim',['dorsal','ombro'],['triceps','abdomen'],'Trabalha costas e ombros sem impacto.');
+L('Hyrox','run',['quadriceps','gluteo'],['dorsal','ombro','abdomen'],'Corrida intercalada com estações funcionais (sled, remo, wall ball, burpee).');
 L('Pilates','pilates',['abdomen'],['gluteo','lombar'],'Core, postura e mobilidade.');
-L('Bike','bike',['quadriceps'],['gluteo','panturrilha'],'Cadência alta e carga moderada.');
 function libOf(name){
   if (LIB[name]) return LIB[name];
   const s = norm(name);
   if (LIBN[s]) return LIBN[s];
+  if (/hyrox/.test(s)) return LIB['Hyrox'];
   if (/corrida|esteira|longao|run/.test(s)) return LIB['Corrida'];
   if (/natac|nado/.test(s)) return LIB['Natação'];
   if (/pilates/.test(s)) return LIB['Pilates'];
-  if (/bike|tork|bicic/.test(s)) return LIB['Bike'];
   let best = null;
   for (const k in LIBN) if (s.includes(k) || (k.includes(s) && s.length > 5)) if (!best || k.length > best.length) best = k;
   return best ? LIBN[best] : { a:'stand', p:[], s:[], tip:'' };
@@ -403,9 +386,9 @@ function libOf(name){
 const groupsOfLib = lb => [...new Set((lb.p||[]).map(m => MUS[m] && MUS[m][1]).filter(Boolean))];
 
 /* ===================== ANIMAÇÕES DA EXECUÇÃO =====================
-   Figura anatômica em traço (estilo ilustração), animada entre a posição inicial (A) e final (B).
-   Os músculos trabalhados aparecem pintados no próprio corpo: vermelho = principal, laranja = secundário.
-   Ângulos em graus: 0 = para cima, 90 = para frente, 180 = para baixo, 270 = para trás. */
+   Figura em traço, animada entre a posição inicial (A) e a final (B).
+   Músculos trabalhados pintados no corpo: vermelho = principal, laranja = secundário.
+   Ângulos: 0 = para cima, 90 = para frente, 180 = para baixo, 270 = para trás. */
 const DEF = { x:60, y:56, t:0, nk:0, ua:180, fa:180, th:180, sh:180 };
 const PZ = (base, a, b, o) => Object.assign({ A:Object.assign({}, base, a), B:Object.assign({}, base, a, b) }, o || {});
 const ST = { x:60, y:56, t:0 }, SEAT = { x:60, y:68, t:0, th:90, sh:180 }, QUAD = { x:42, y:76, t:68, ua:180, fa:180, th:180, sh:270, ft:270 };
@@ -420,7 +403,6 @@ const ANIM = {
   fly:      PZ(ST,{ua:265,fa:275},{ua:235,fa:80},{front:1}),
   revfly:   PZ(ST,{ua:232,fa:85},{ua:268,fa:272},{front:1,back:1}),
   latraise: PZ(ST,{ua:188,fa:186},{ua:266,fa:262},{front:1,eq:'db'}),
-  angel:    PZ(ST,{ua:205,fa:200},{ua:330,fa:345},{front:1,back:1}),
   extrot:   PZ(ST,{ua:180,fa:95},{fa:250},{front:1}),
   frontraise:PZ(ST,{ua:182,fa:182},{ua:95,fa:90},{eq:'db'}),
   benchinc: PZ({x:72,y:72,t:300,th:100,sh:178},{ua:170,fa:10},{ua:5,fa:5},{eq:'db',props:[['l',36,56,78,79,6],['l',76,80,76,95,3]]}),
@@ -440,13 +422,13 @@ const ANIM = {
   seatedcurl:PZ({x:55,y:66,t:-10,ua:170,fa:150,th:90},{sh:92},{sh:192},{props:SEATP}),
   legext:   PZ({x:55,y:66,t:-8,ua:175,fa:170,th:90},{sh:188},{sh:95},{props:SEATP}),
   abduction:PZ({x:60,y:66,t:0,ua:200,fa:170},{th:178,sh:180},{th:212,sh:200},{front:1,props:[['b',38,70,44,5]]}),
+  adduction:PZ({x:60,y:66,t:0,ua:200,fa:170},{th:214,sh:202},{th:180,sh:181},{front:1,props:[['b',38,70,44,5]]}),
   calf:     PZ(ST,{ft:92},{y:50,ft:145},{props:[['b',52,94,24,3]]}),
   bentrow:  PZ({x:52,y:58,t:65,th:168,sh:190},{ua:180,fa:180},{ua:240,fa:172},{eq:'bar'}),
   hipthrust:PZ({ua:150,fa:80},{x:56,y:86,t:285,th:55,sh:170},{x:56,y:76,t:268,th:92,sh:180},{eq:'bar',props:[['b',12,78,26,5],['l',24,82,24,96,3]]}),
   bridge:   PZ({ua:95,fa:95},{x:56,y:91,t:277,th:58,sh:162},{y:82,t:258,th:80,sh:168},{floor:97}),
   bulgarian:PZ({},{x:62,y:60,t:8,ua:180,fa:180,th:160,sh:182,th2:200,sh2:290},{x:58,y:70,t:15,th:105,sh:185,th2:215,sh2:290},{eq:'db',props:[['b',16,70,26,5],['l',29,74,29,96,3]]}),
   lunge:    PZ({},{x:60,y:56,t:0,th:180,sh:180,th2:180,sh2:180},{x:56,y:70,t:5,th:100,sh:185,th2:205,sh2:265}),
-  wgs:      PZ({x:56,y:70,t:30,th:100,sh:185,th2:205,sh2:265},{ua:180,fa:180},{ua:5,fa:5,t:20}),
   legpress: PZ({x:42,y:78,t:300,ua:150,fa:120},{th:30,sh:120},{th:55,sh:52},{props:[['l',20,62,52,86,6],['l',78,30,92,62,5]]}),
   stepup:   PZ({},{x:50,y:60,t:10,th:120,sh:180,th2:185,sh2:180},{x:66,y:48,t:0,th:180,sh:180,th2:210,sh2:240},{props:[['b',56,84,26,12]]}),
   kickback: PZ({x:58,y:58,t:20,ua:150,fa:170,th:178,sh:180},{th2:185,sh2:185},{th2:235,sh2:235},{cable2:[8,92],props:[['l',80,30,80,95,4]]}),
@@ -455,20 +437,12 @@ const ANIM = {
   pullover: PZ({x:58,y:58,t:20},{ua:40,fa:40},{ua:168,fa:168},{cable:[98,4]}),
   facepull: PZ(ST,{ua:85,fa:85},{ua:-80,fa:15},{cable:[110,30]}),
   catcow:   PZ(QUAD,{t:64,nk:25},{t:78,nk:-30}),
-  thoracic: PZ(QUAD,{ua2:180,fa2:180},{ua2:10,fa2:10}),
-  hydrant:  PZ(QUAD,{th2:180,sh2:270},{th2:250,sh2:265}),
-  child:    PZ({ft:265},{x:40,y:84,t:20,ua:20,fa:20,th:95,sh:265},{x:36,y:88,t:78,ua:80,fa:82},{floor:93}),
-  hamswing: PZ({x:62,y:89,t:270,ua:90,fa:90,th2:90,sh2:90},{th:90,sh:90},{th:12,sh:10},{floor:94}),
-  openbook: PZ({x:66,y:88,t:270,th:60,sh:120},{ua:85,fa:85},{ua:-75,fa:-75},{floor:93}),
-  ninety:   PZ({x:56,y:88,th:85,sh:200,th2:255,sh2:200,ua:150,fa:150},{t:0},{t:38},{floor:93}),
-  ankle:    PZ({y:74,t:0,ua:120,fa:60,th2:180,sh2:270,ft2:270},{x:52,th:95,sh:180},{x:57,th:85,sh:202},{floor:93}),
   hyperext: PZ({x:60,y:62,th:245,sh:245},{t:150,ua:200,fa:200},{t:72,ua:110,fa:110},{props:[['l',50,67,72,59,6],['l',61,66,61,95,4]]}),
   crunch:   PZ({x:62,y:90,ua:300,fa:300,th:55,sh:150},{t:270},{t:300},{floor:94}),
   pilates:  PZ({x:62,y:90,th:30,sh:30,th2:30,sh2:30},{t:295,ua:90,fa:95},{t:300,ua:100,fa:85},{floor:94,per:.9}),
   legraise: PZ({x:60,y:62,t:0,ua:0,fa:0},{th:180,sh:180},{th:92,sh:120},{props:[['l',36,8,84,8,4]]}),
   run:      PZ({},{x:60,y:56,t:12,ua:215,fa:110,ua2:150,fa2:60,th:150,sh:205,th2:210,sh2:260},{y:53,ua:150,fa:60,ua2:215,fa2:110,th:210,sh:260,th2:150,sh2:205},{per:.9}),
-  swim:     PZ({x:70,y:58,t:270,th:90,sh:90,th2:95,sh2:95},{ua:270,fa:270,ua2:90,fa2:90},{ua:90,fa:90,ua2:-90,fa2:-90},{per:1.8,floor:-1,water:1}),
-  bike:     PZ({x:56,y:62,t:35,ua:100,fa:110},{th:60,sh:170,th2:120,sh2:200},{th:120,sh:200,th2:60,sh2:170},{per:.8,props:[['l',56,66,84,62,4]]})
+  swim:     PZ({x:70,y:58,t:270,th:90,sh:90,th2:95,sh2:95},{ua:270,fa:270,ua2:90,fa2:90},{ua:90,fa:90,ua2:-90,fa2:-90},{per:1.8,floor:-1,water:1})
 };
 const R = Math.PI/180;
 const vec = (a,l) => [Math.sin(a*R)*l, -Math.cos(a*R)*l];
@@ -484,7 +458,6 @@ function poseAt(an, f){
 }
 const INK = '#1b1f27', SKIN = '#ffffff', SKIN2 = '#e9ebef', HOT = '#e2504a', WARM = '#f4a64a';
 const ALIAS = { peitoSup:'peito', ombroLat:'ombro', manguito:'ombroPost' };
-/* um segmento do corpo: contorno escuro + preenchimento (dá o efeito de ilustração em traço) */
 const segO = (a,b,w) => '<line x1="'+f1(a[0])+'" y1="'+f1(a[1])+'" x2="'+f1(b[0])+'" y2="'+f1(b[1])+'" stroke="'+INK+'" stroke-width="'+(w+2.4)+'" stroke-linecap="round"/>';
 const segF = (a,b,w,c) => '<line x1="'+f1(a[0])+'" y1="'+f1(a[1])+'" x2="'+f1(b[0])+'" y2="'+f1(b[1])+'" stroke="'+c+'" stroke-width="'+w+'" stroke-linecap="round"/>';
 const blob = (c,rx,ry,rot,fill) => '<ellipse cx="'+f1(c[0])+'" cy="'+f1(c[1])+'" rx="'+rx+'" ry="'+ry+'" transform="rotate('+f1(rot)+' '+f1(c[0])+' '+f1(c[1])+')" fill="'+fill+'" opacity=".92"/>';
@@ -503,23 +476,16 @@ function figSVG(an, p, mus){
   const L1 = leg(h1, p.th, p.sh, p.ft != null ? p.ft : p.sh - 90), L2 = leg(h2, th2, sh2, p.ft2 != null ? p.ft2 : sh2 - 90);
   const cUp = anyCol(['biceps','triceps']), cFo = anyCol(['braquial']), cTh = anyCol(['quadriceps','posterior','adutor']), cSh = anyCol(['panturrilha']);
   const cDel = anyCol(['ombro','ombroLat','ombroPost','manguito']);
-  const limb = (L, far) => { // perna
-    const base = far ? SKIN2 : SKIN;
+  const limb = (L, far) => { const base = far ? SKIN2 : SKIN;
     return segO(L[0],L[1],9) + segO(L[1],L[2],6.6) + (L[3] ? segO(L[2],L[3],3.6) : '')
-      + segF(L[0],L[1],9,cTh || base) + segF(L[1],L[2],6.6,cSh || base) + (L[3] ? segF(L[2],L[3],3.6,base) : '')
-      + (!cTh ? '<line x1="'+f1(L[0][0]+(L[1][0]-L[0][0])*.25)+'" y1="'+f1(L[0][1]+(L[1][1]-L[0][1])*.25)+'" x2="'+f1(L[0][0]+(L[1][0]-L[0][0])*.8)+'" y2="'+f1(L[0][1]+(L[1][1]-L[0][1])*.8)+'" stroke="'+INK+'" stroke-width=".5" opacity=".35"/>' : '');
-  };
+      + segF(L[0],L[1],9,cTh || base) + segF(L[1],L[2],6.6,cSh || base) + (L[3] ? segF(L[2],L[3],3.6,base) : ''); };
   const armS = (A, far) => { const base = far ? SKIN2 : SKIN;
     return segO(A[0],A[1],6.4) + segO(A[1],A[2],5) + segF(A[0],A[1],6.4,cUp || base) + segF(A[1],A[2],5,cFo || base)
       + '<circle cx="'+f1(A[0][0])+'" cy="'+f1(A[0][1])+'" r="4.1" fill="'+(cDel || base)+'" stroke="'+INK+'" stroke-width="1"/>'
       + '<circle cx="'+f1(A[2][0])+'" cy="'+f1(A[2][1])+'" r="2.5" fill="'+base+'" stroke="'+INK+'" stroke-width="1"/>'; };
-  // tronco
-  const tw = fr ? 19 : 13;
-  const up = (r) => ad(hip, vec(p.t, 25 * r));
-  const nF = vec(p.t + 90, 1), side = d => [nF[0]*d, nF[1]*d];
+  const tw = fr ? 19 : 13, up = r => ad(hip, vec(p.t, 25 * r)), nF = vec(p.t + 90, 1), side = d => [nF[0]*d, nF[1]*d], rot = p.t;
   let torso = segO(hip, sh, tw) + segO(sh, neck, 5) + segF(hip, sh, tw, SKIN) + segF(sh, neck, 5, SKIN);
-  if (fr){ torso += segO(s1, s2, 8.5) + segF(s1, s2, 8.5, SKIN) + segF(hip, sh, tw, SKIN); }
-  const rot = p.t;
+  if (fr) torso += segO(s1, s2, 8.5) + segF(s1, s2, 8.5, SKIN) + segF(hip, sh, tw, SKIN);
   const pc = col('peito') || col('peitoSup'), ab = anyCol(['abdomen','obliquo']), ds = anyCol(['dorsal','trapezio']), lb = col('lombar'), gl = anyCol(['gluteo','gluteoMed']);
   if (fr && !an.back){
     if (pc) torso += blob(ad(up(.72), side(-3.6)), 4.3, 3.6, rot, pc) + blob(ad(up(.72), side(3.6)), 4.3, 3.6, rot, pc);
@@ -528,7 +494,6 @@ function figSVG(an, p, mus){
     if (gl) torso += blob(ad(hip, side(-6)), 2.4, 3.2, rot, gl) + blob(ad(hip, side(6)), 2.4, 3.2, rot, gl);
   } else if (fr){
     if (ds) torso += blob(ad(up(.6), side(-4.2)), 4.3, 7, rot, ds) + blob(ad(up(.6), side(4.2)), 4.3, 7, rot, ds);
-    if (pc) torso += blob(up(.8), 6, 2.5, rot, pc);
     if (lb) torso += blob(up(.2), 4, 3, rot, lb);
   } else {
     const fd = side(3.2), bd = side(-3.2);
@@ -538,13 +503,10 @@ function figSVG(an, p, mus){
     if (lb) torso += blob(ad(up(.18), bd), 2.6, 3.4, rot, lb);
   }
   if (gl && !fr) torso += blob(ad(hip, side(-2.6)), 4.4, 4.8, rot, gl);
-  if (!fr){ // linhas de definição (peito e abdômen)
-    const a1 = ad(up(.62), side(5.2)), a2 = ad(up(.62), side(1));
-    torso += '<line x1="'+f1(a1[0])+'" y1="'+f1(a1[1])+'" x2="'+f1(a2[0])+'" y2="'+f1(a2[1])+'" stroke="'+INK+'" stroke-width=".7" opacity=".45"/>';
-  } else if (!an.back){
-    const c1 = up(.3), c2 = up(.62);
-    torso += '<line x1="'+f1(c1[0])+'" y1="'+f1(c1[1])+'" x2="'+f1(c2[0])+'" y2="'+f1(c2[1])+'" stroke="'+INK+'" stroke-width=".6" opacity=".4"/>';
-  }
+  if (!fr){ const a1 = ad(up(.62), side(5.2)), a2 = ad(up(.62), side(1));
+    torso += '<line x1="'+f1(a1[0])+'" y1="'+f1(a1[1])+'" x2="'+f1(a2[0])+'" y2="'+f1(a2[1])+'" stroke="'+INK+'" stroke-width=".7" opacity=".45"/>'; }
+  else if (!an.back){ const c1 = up(.3), c2 = up(.62);
+    torso += '<line x1="'+f1(c1[0])+'" y1="'+f1(c1[1])+'" x2="'+f1(c2[0])+'" y2="'+f1(c2[1])+'" stroke="'+INK+'" stroke-width=".6" opacity=".4"/>'; }
   const headS = '<circle cx="'+f1(head[0])+'" cy="'+f1(head[1])+'" r="6.2" fill="'+SKIN+'" stroke="'+INK+'" stroke-width="1.2"/>'
     + (fr ? '' : '<path d="M'+f1(head[0]-5)+' '+f1(head[1]-3)+' q5 -6 10 0" fill="'+INK+'" opacity=".75"/>');
   let s = '';
@@ -582,15 +544,14 @@ function animLoop(ts){
   els.forEach(el => {
     const an = ANIM[el.dataset.a]; if (!an) return;
     if (!el._m){ try { el._m = JSON.parse(el.dataset.m || '{}'); } catch(e){ el._m = {}; } }
-    const per = (an.per || 2.4) * (REDUCED ? 2 : 1), ph = (ts / 1000 % per) / per;
-    const f = (1 - Math.cos(ph * 2 * Math.PI)) / 2;
+    const per = (an.per || 2.4) * (REDUCED ? 2 : 1), ph = (ts / 1000 % per) / per, f = (1 - Math.cos(ph * 2 * Math.PI)) / 2;
     const g = el.querySelector('.fg'); if (g) g.innerHTML = figSVG(an, poseAt(an, f), el._m);
   });
   requestAnimationFrame(animLoop);
 }
 function kickAnim(){ if (!animOn && document.querySelector('svg.anim[data-a]')){ animOn = true; requestAnimationFrame(animLoop); } }
 
-/* ===================== MAPA MUSCULAR (frente e costas) ===================== */
+/* ===================== MAPA MUSCULAR ===================== */
 const pairR = (k,cx,cy,rx,ry) => [[k,cx,cy,rx,ry],[k,80-cx,cy,rx,ry]];
 const FRONT = [...pairR('ombro',24,38,6.5,6), ...pairR('peito',32.5,45,8.5,6.5), ...pairR('biceps',19.5,55,4.2,8.5), ...pairR('braquial',16.5,74,3.8,10),
   ['abdomen',40,66,5,14], ...pairR('obliquo',30,67,3.5,10), ...pairR('quadriceps',33,104,6.3,17), ...pairR('adutor',37.6,97,2.4,9), ...pairR('panturrilha',33.5,138,4,11)];
@@ -612,76 +573,50 @@ function musMap(pri, sec){
 /* ===================== FICHAS ===================== */
 const TYPES = { gym:['Musculação','🏋️'], warm:['Aquecimento no solo','🧘'], mob:['Mobilidade','🧘'], run:['Corrida','🏃'], swim:['Natação','🏊'], pil:['Pilates','🤸'], simple:['Atividade','⚡'] };
 const tyOf = p => TYPES[p.type] ? p.type : 'simple';
-const icon = p => TYPES[tyOf(p)][1];
+const icon = p => /hyrox/i.test(p.name) ? '🔥' : TYPES[tyOf(p)][1];
 const COLORS = ['#1d6fe0','#e2504a','#e05a9b','#12a37a','#e8a317','#8068f0','#0f8f86','#c05fd6','#7a8aa3'];
 const X = (name, sets, reps, rest, grp) => ({ name, sets, reps, rest, grp: grp || '' });
-const W = (name, reps) => X(name, 1, reps, 0, 'Aquecimento no solo');
 function mkPlan(o){ o.ex = (o.ex || []).map((e,i) => Object.assign({ id:'e'+i }, e)); o.title = o.title || o.name; o.tag = o.tag || o.name; return o; }
 
-function FICHA_MAX(){
-  const P = 'Do personal', C = 'Complemento', PA = 'Do personal · abdômen';
+/* Ficha de dezembro: Pilates + esteira 5 km na segunda e na terça; academia de quarta a domingo (A → E) */
+function FICHA_DEZ(){
+  const P = 'Bloco obrigatório do personal', C = 'Complementos';
   const plans = [
-    mkPlan({ id:'t1', type:'gym', name:'Treino 1 · Costas', title:'Costas em V + Bíceps + Ombro posterior', tag:'Costas', color:'#1d6fe0',
-      focus:'Ênfase: dorsais, bíceps e deltoide posterior · complementos de ombro lateral e tríceps',
-      note:'Dia seguinte ao longão: sem complementos de perna, para as pernas descansarem.',
-      ex:[X('Rotação externa na polia',3,'10–12',40,P), X('Puxada alta frente',4,'10–12',60,P), X('Remada baixa',4,'10–12',60,P), X('Pulldown',4,'10–12',60,P),
-        X('Crucifixo inverso na máquina',3,'12–15',45,P), X('Elevação lateral na polia',2,'12–15',45,C),
-        X('Rosca direta na barra W',4,'10–12',60,P), X('Rosca com halteres no banco inclinado',3,'10–12',60,P),
-        X('Tríceps com barra na polia alta',2,'10–12',45,C)] }),
-    mkPlan({ id:'t3', type:'gym', name:'Treino 3 · Pernas', title:'Pernas completas', tag:'Pernas', color:'#2aa7e0',
-      focus:'Ênfase: quadríceps, posteriores, glúteos e panturrilhas · complementos de peito, costas, ombros e braços',
-      note:'Pernas primeiro, com energia total. A parte de cima vem no fim.',
-      ex:[X('Agachamento livre (peso corporal)',2,'15–20',40,P), X('Agachamento sumô (kettlebell)',3,'10',60,P), X('Mesa flexora',4,'10–12',60,P), X('Stiff',3,'10',60,P),
+    mkPlan({ id:'dA', type:'gym', name:'Treino A · Dorsais', title:'Dorsais, bíceps e glúteos', tag:'A · Costas', color:'#1d6fe0',
+      focus:'Costas em V e bíceps · complementos de glúteo/quadríceps, peito superior e abdômen',
+      ex:[X('Rotação externa na polia',3,'10–12',40,P), X('Puxada alta frente',4,'10–12',60,P), X('Remada baixa',4,'10–12',60,P), X('Pulldown na polia',4,'10–12',60,P),
+        X('Crucifixo inverso na máquina',3,'12–15',45,P), X('Rosca direta na barra W',4,'10–12',60,P), X('Rosca com halteres no banco inclinado',4,'10–12',60,P),
+        X('Búlgaro com halteres',2,'10/perna',60,C), X('Supino inclinado no Smith',2,'8–12',60,C), X('Abdominal infra no chão',2,'12–15',40,C)] }),
+    mkPlan({ id:'dB', type:'gym', name:'Treino B · Peitoral', title:'Peito, ombros e tríceps', tag:'B · Peito', color:'#e2504a',
+      focus:'Peitoral, deltoides e tríceps · complementos de posteriores e braquial',
+      note:'Dia de tronco: se quiser uma esteira extra de 5–10 km na semana, este é o melhor dia (depois do treino).',
+      ex:[X('Rotação externa na polia',3,'10–12',40,P), X('Desenvolvimento',4,'10–12',60,P), X('Voador (crucifixo máquina)',4,'10–12',60,P), X('Supino inclinado com halteres',4,'10–12',60,P),
+        X('Cross over (crucifixo na polia)',4,'10–12',60,P), X('Elevação lateral com halteres',4,'12–15',45,P), X('Tríceps testa',4,'10–12',60,P), X('Tríceps corda',4,'10–12',45,P),
+        X('Cadeira flexora',2,'10–12',45,C), X('Rosca martelo com corda na polia',2,'10–12',45,C)] }),
+    mkPlan({ id:'dC', type:'gym', name:'Treino C · Pernas', title:'Pernas completas e costas', tag:'C · Pernas', color:'#2aa7e0',
+      focus:'Quadríceps, posteriores, glúteos e panturrilhas · complemento de costas',
+      note:'A remada é o terceiro estímulo semanal de costas, junto com quarta (A) e sábado (D).',
+      ex:[X('Agachamento livre',2,'15–20',40,P), X('Agachamento sumô com kettlebell',3,'10–12',60,P), X('Mesa flexora',4,'10–12',60,P), X('Stiff',4,'10–12',60,P),
         X('Cadeira abdutora',4,'12–15',45,P), X('Gêmeos em pé',4,'15–20',45,P),
-        X('Supino inclinado na barra guiada',2,'10–12',60,C), X('Remada baixa pronada na máquina',2,'10–12',60,C), X('Elevação lateral com halteres',2,'12–15',45,C),
-        X('Rosca martelo com corda na polia',2,'10–12',45,C), X('Tríceps na barra paralela',2,'8–12',45,C)] }),
-    mkPlan({ id:'t2', type:'gym', name:'Treino 2 · Peitoral', title:'Peito + Ombros + Tríceps', tag:'Peito', color:'#e2504a',
-      focus:'Ênfase: peitoral, deltoides e tríceps · complementos de costas/bíceps, quadríceps/glúteos e posteriores',
-      note:'Complementos de perna com carga leve: amanhã é o treino de glúteos.',
-      ex:[X('Rotação externa na polia',3,'10–12',40,P), X('Desenvolvimento',4,'10–12',60,P), X('Voador',4,'10–12',60,P), X('Supino inclinado com halteres',4,'10–12',60,P),
-        X('Cross over',4,'10–12',60,P), X('Elevação lateral com halteres',4,'12–15',45,P), X('Tríceps testa',4,'10–12',60,P), X('Tríceps corda',3,'12–15',45,P),
-        X('Puxada alta aberta pronada',2,'10–12',60,C), X('Agachamento no Smith (carga leve)',2,'10–12',60,C), X('Cadeira flexora (carga leve)',2,'10–12',45,C)] }),
-    mkPlan({ id:'t5', type:'gym', name:'Treino 5 · Glúteos', title:'Glúteos em foco', tag:'Glúteos', color:'#e05a9b',
-      focus:'Ênfase: glúteo máximo e médio, posteriores e quadríceps · complementos de peito, costas, ombros e braços',
-      note:'Elevação pélvica: segure 20 s no topo da última repetição de cada série. Step-up e recuo: alterne um por semana. Os complementos de cima podem ser feitos em dupla (supino + puxada, rosca + francês).',
-      ex:[X('Levantamento terra sumô',3,'8–10',90,'Principais'), X('Elevação pélvica',3,'8–10',90,'Principais'), X('Búlgaro com peso',3,'8–10/perna',60,'Principais'),
-        X('Leg press 45°',3,'10–12',60,'Principais'), X('Step-up no Smith ou recuo (alternando por semana)',2,'10/perna',60,'Principais'),
-        X('Mesa flexora',2,'10–12',60,'Principais'), X('Cadeira extensora',2,'12–15',45,'Principais'), X('Glúteo na polia',2,'12–15/perna',45,'Principais'),
-        X('Supino reto com barra',2,'10–12',60,C), X('Puxada alta fechada neutra',2,'10–12',60,C), X('Desenvolvimento com halteres',2,'10–12',60,C),
-        X('Rosca inclinada com halteres',2,'10–12',45,C), X('Tríceps francês lateral com halter',2,'10–12',45,C)] }),
-    mkPlan({ id:'t4', type:'gym', name:'Treino 4 · Ombros', title:'Ombros + Peito + Costas + Braços', tag:'Ombros', color:'#e8a317',
-      focus:'Ênfase: deltoides e complementar (peito, costas, bíceps, tríceps e abdômen)',
-      note:'Faça depois da corrida longa, de preferência à tarde. Domingo sem longão: adicione "Pernas extra" e a esteira 1–3 km em Sessões deste dia.',
-      ex:[X('Supino reto com halteres',4,'10–12',60,P), X('Remada curvada',4,'10–12',60,P), X('Crucifixo inclinado',3,'10–12',60,P),
-        X('Elevação frontal',3,'10–12',45,P), X('Rosca martelo',3,'10–12',45,P), X('Tríceps pulley barra reta',4,'10–12',60,P),
-        X('Abdominal na corda',3,'10–12',40,PA), X('Abdominal infra no chão',3,'10–12',40,PA), X('Prancha',2,'40 s',40,PA)] }),
-    mkPlan({ id:'t4p', type:'gym', name:'Pernas extra (domingo sem longão)', title:'Complemento de pernas', tag:'Pernas extra', color:'#2aa7e0',
-      focus:'Só nos domingos sem corrida longa: mantém as pernas dentro das 48 h',
-      ex:[X('Leg press 45°',2,'10–12',60,C), X('Mesa flexora',2,'10–12',45,C)] }),
+        X('Leg press 45°',2,'10–12',60,C), X('Cadeira extensora',2,'12–15',45,C), X('Cadeira adutora',2,'12–15',45,C), X('Remada baixa pronada na máquina',2,'10–12',60,C)] }),
+    mkPlan({ id:'dD', type:'gym', name:'Treino D · Deltoides', title:'Deltoides e complementar', tag:'D · Ombros', color:'#e8a317',
+      focus:'Ombros, peito, costas e braços · complementos de lombar/glúteo e panturrilha',
+      ex:[X('Supino reto com halteres',4,'10–12',60,P), X('Remada curvada',4,'10–12',60,P), X('Crucifixo inclinado',3,'10–12',60,P), X('Elevação frontal',3,'10–12',45,P),
+        X('Rosca martelo com halteres',3,'10–12',45,P), X('Tríceps pulley barra reta',4,'10–12',60,P),
+        X('Elevação lateral com halteres',2,'12–15',45,C), X('Banco romano',2,'10–12',60,C), X('Panturrilha sentado na máquina',3,'12–20',45,C), X('Tríceps Carter',2,'10–12',60,C)] }),
+    mkPlan({ id:'dE', type:'gym', name:'Treino E · Glúteos', title:'Glúteos, quadril e abdômen', tag:'E · Glúteos', color:'#e05a9b',
+      focus:'Sessão adicional com foco em volume, projeção e arredondamento dos glúteos',
+      note:'Quinto dia seguido de academia: se as cargas caírem, faça esta sessão mais leve. Elevação pélvica: segure 20 s no topo da última repetição.',
+      ex:[X('Agachamento no Smith',3,'10–12',75,'Sessão de glúteos'), X('Leg press horizontal',2,'10–12',60,'Sessão de glúteos'), X('Elevação pélvica',3,'8–12',75,'Sessão de glúteos'),
+        X('Cadeira abdutora',3,'15–20',45,'Sessão de glúteos'), X('Búlgaro com halteres',2,'10/perna',60,'Sessão de glúteos'),
+        X('Panturrilha sentado na máquina',2,'15–20',45,'Sessão de glúteos'), X('Abdominal na corda',2,'12–15',40,'Sessão de glúteos')] }),
     mkPlan({ id:'pil', type:'pil', name:'Pilates', title:'Pilates · core e mobilidade', tag:'Pilates', color:'#8068f0', focus:'Core, postura e mobilidade (com a professora)', min:55 }),
-    mkPlan({ id:'nat', type:'swim', name:'Natação (aula livre)', title:'Natação + corrida', tag:'Natação', color:'#0f8f86', focus:'Dia sem musculação: natação e corrida', min:50 }),
-    mkPlan({ id:'r13', type:'run', name:'Esteira pós-treino', title:'Esteira pós-treino', tag:'1–3 km', color:'#12a37a', focus:'1 a 3 km, conforme o tempo do dia', km:'1–3' }),
-    mkPlan({ id:'r10', type:'run', name:'Esteira 10 km', title:'Esteira 10 km', tag:'10 km', color:'#12a37a', focus:'Ritmo confortável. Na semana em que o longão passar de 20 km, faça 5 km.', km:'10' }),
-    mkPlan({ id:'r3', type:'run', name:'Corrida 3 km', title:'Corrida 3 km', tag:'3 km', color:'#12a37a', focus:'Depois da natação, ritmo leve', km:'3' }),
-    mkPlan({ id:'long', type:'run', name:'Corrida longa', title:'Corrida longa', tag:'Longão', color:'#12a37a', focus:'10 a 25 km em ritmo de conversa. Aumente no máximo ~10% por semana.', km:'10–25' }),
-    mkPlan({ id:'aqC', type:'warm', name:'Aquecimento · costas', tag:'Aquec.', color:'#8068f0', ex:[W('Gato-vaca','1 × 10'), W('Rotação torácica em quadrupedia','1 × 8/lado'), W('Prancha com toque no ombro','1 × 10/lado')] }),
-    mkPlan({ id:'aqP', type:'warm', name:'Aquecimento · pernas', tag:'Aquec.', color:'#8068f0', ex:[W("World's greatest stretch",'1 × 5/lado'), W('Mobilidade 90/90 de quadril','1 × 8/lado'), W('Ponte de glúteo','1 × 15')] }),
-    mkPlan({ id:'aqQ', type:'warm', name:'Aquecimento · antes da corrida', tag:'Aquec.', color:'#8068f0', ex:[W('Gato-vaca','1 × 10'), W('Mobilidade 90/90 de quadril','1 × 8/lado'), W('Mobilidade de tornozelo ajoelhado','1 × 10/lado')] }),
-    mkPlan({ id:'aqT', type:'warm', name:'Aquecimento · peito', tag:'Aquec.', color:'#8068f0', ex:[W('Abertura torácica deitado','1 × 8/lado'), W('Prancha com toque no ombro','1 × 10/lado'), W('Anjo no solo','1 × 10')] }),
-    mkPlan({ id:'aqG', type:'warm', name:'Aquecimento · glúteos', tag:'Aquec.', color:'#8068f0', ex:[W('Ponte de glúteo','1 × 15'), W('Hidrante em quadrupedia','1 × 12/lado'), W('Posterior deitado dinâmico','1 × 10/lado')] }),
-    mkPlan({ id:'aqN', type:'warm', name:'Aquecimento · natação', tag:'Aquec.', color:'#8068f0', ex:[W('Gato-vaca','1 × 10'), W('Abertura torácica deitado','1 × 8/lado'), W('Anjo no solo','1 × 10')] }),
-    mkPlan({ id:'aqL', type:'warm', name:'Aquecimento · longão', tag:'Aquec.', color:'#8068f0', ex:[W('Ponte de glúteo','1 × 15'), W('Afundo com alongamento de iliopsoas','1 × 6/lado'), W('Mobilidade de tornozelo ajoelhado','1 × 10/lado')] }),
-    mkPlan({ id:'aqO', type:'warm', name:'Aquecimento · ombros', tag:'Aquec.', color:'#8068f0', ex:[W('Gato-vaca','1 × 10'), W('Abertura torácica deitado','1 × 8/lado'), W('Prancha com toque no ombro','1 × 10/lado')] })
+    mkPlan({ id:'esteira', type:'run', name:'Esteira 5 km', title:'Esteira 5 km', tag:'5 km', color:'#12a37a', focus:'Depois do Pilates, ritmo confortável, de conversa.', km:'5' }),
+    mkPlan({ id:'nat', type:'swim', name:'Natação (aula livre)', title:'Natação', tag:'Natação', color:'#0f8f86', focus:'Costas, ombros e condicionamento sem impacto', min:50 }),
+    mkPlan({ id:'hyrox', type:'simple', name:'Hyrox', title:'Hyrox', tag:'Hyrox', color:'#c05fd6', focus:'Corrida + estações funcionais', min:60 })
   ];
-  const week = [
-    ['aqC','t1','r13'],          // Seg · Treino 1 Costas
-    ['aqP','t3','r13'],          // Ter · Treino 3 Pernas
-    ['aqQ','pil','r10'],         // Qua · Pilates + 10 km
-    ['aqT','t2','r13'],          // Qui · Treino 2 Peito
-    ['aqG','t5','r13'],          // Sex · Treino 5 Glúteos
-    ['aqN','nat','r3'],          // Sáb · Natação + corrida (sem musculação)
-    ['aqL','long','aqO','t4']    // Dom · Corrida longa + Treino 4 Ombros
-  ];
+  // 0 = segunda … 6 = domingo
+  const week = [['pil','esteira'], ['pil','esteira'], ['dA'], ['dB'], ['dC'], ['dD'], ['dE']];
   return { plans, week };
 }
 function FICHA_FB3(){
@@ -692,24 +627,28 @@ function FICHA_FB3(){
     mkPlan({ id:'fb', type:'gym', name:'Full Body B', title:'Full Body B · corpo todo', tag:'Full Body B', color:'#e05a9b', focus:'Variação com ênfase em glúteos e costas',
       ex:[X('Leg press 45°',3,'10–12',90), X('Supino inclinado com halteres',3,'8–12',90), X('Remada baixa',3,'8–12',75), X('Elevação lateral com halteres',3,'12–15',45),
         X('Stiff com halteres',3,'10–12',75), X('Elevação pélvica',3,'10–12',75), X('Rosca martelo',3,'10–12',60), X('Abdominal na polia',3,'12–15',45)] }),
-    mkPlan({ id:'cv', type:'run', name:'Cardio leve', title:'Cardio leve', tag:'Cardio', color:'#12a37a', focus:'20–30 min em ritmo confortável', km:'2–4' }),
-    mkPlan({ id:'aq', type:'warm', name:'Aquecimento', tag:'Aquec.', color:'#8068f0', ex:[W('Gato-vaca','1 × 10'), W('Ponte de glúteo','1 × 15'), W('Prancha','1 × 30 s')] })
+    mkPlan({ id:'cv', type:'run', name:'Cardio leve', title:'Cardio leve', tag:'Cardio', color:'#12a37a', focus:'20–30 min em ritmo confortável', km:'2–4' })
   ];
-  return { plans, week:[['aq','fa'], ['cv'], ['aq','fb'], [], ['aq','fa'], ['cv'], []] };
+  return { plans, week:[['fa'], ['cv'], ['fb'], [], ['fa'], ['cv'], []] };
 }
 const TEMPLATES = [
-  ['max','Ficha Shape em V','5 treinos com ênfase (costas, pernas, peito, glúteos e ombros) + complementos, Pilates, natação e corridas.',FICHA_MAX],
+  ['dez','Ficha Shape em V (A a E)','Pilates + esteira na segunda e terça; 5 treinos na academia de quarta a domingo.',FICHA_DEZ],
   ['fb3','Full Body 3× (iniciante)','Dois treinos de corpo inteiro alternados em 3 dias + cardio leve.',FICHA_FB3]
 ];
 
-/* ===================== ESTADO ===================== */
-function defaultState(){ return { v:5, fv:0, setup:false, appName:'', plans:[], week:[[],[],[],[],[],[],[]], start:TODAY, schedule:{}, logs:{}, day:{}, extra:{}, weights:[], measures:[], updated:0 }; }
+/* ===================== ESTADO =====================
+   A agenda é feita de "períodos" (normalmente um mês), cada um com a sua semana-modelo.
+   Dias fora de qualquer período ficam vazios até você cadastrar o mês. */
+function defaultState(){ return { v:6, fv:0, setup:false, appName:'', plans:[], periods:[], schedule:{}, logs:{}, day:{}, extra:{}, weights:[], measures:[], updated:0 }; }
+const emptyWeek = () => [[],[],[],[],[],[],[]];
 function normalize(o){
   const s = Object.assign(defaultState(), o || {});
-  if (!Array.isArray(s.week) || s.week.length !== 7) s.week = defaultState().week;
-  s.week = s.week.map(a => Array.isArray(a) ? a : []);
   ['schedule','logs','day','extra'].forEach(k => { if (!s[k] || typeof s[k] !== 'object' || Array.isArray(s[k])) s[k] = {}; });
-  ['weights','measures','plans'].forEach(k => { if (!Array.isArray(s[k])) s[k] = []; });
+  ['weights','measures','plans','periods'].forEach(k => { if (!Array.isArray(s[k])) s[k] = []; });
+  if (!s.periods.length && Array.isArray(s.week) && s.week.some(d => d && d.length))
+    s.periods.push({ id:'p0', from: s.start || '2000-01-01', to:'', week: s.week.map(a => Array.isArray(a) ? a : []) });
+  delete s.week; delete s.start;
+  s.periods.forEach(p => { if (!Array.isArray(p.week) || p.week.length !== 7) p.week = emptyWeek(); if (!p.id) p.id = 'p'+uid(); if (p.to == null) p.to = ''; });
   s.plans.forEach(p => {
     if (!Array.isArray(p.ex)) p.ex = [];
     p.ex.forEach((e,i) => { if (!e.id) e.id = 'e'+i; if (e.rest == null) e.rest = 60; if (e.sets == null) e.sets = e.psets || 0; });
@@ -717,7 +656,6 @@ function normalize(o){
     if (p.type === 'run' && typeof p.km === 'number') p.km = String(p.km);
   });
   if (o && o.setup === undefined && s.plans.length) s.setup = true;
-  if (o && !o.start) s.start = '2000-01-01';
   s.weights.forEach(w => { if (w.waist || w.bf){ let m = s.measures.find(x => x.d === w.d); if (!m) s.measures.push(m = { d:w.d, m:{} });
       if (w.waist && !m.m.cintura) m.m.cintura = w.waist; if (w.bf && !m.m.bf) m.m.bf = w.bf; } delete w.waist; delete w.bf; });
   return s;
@@ -739,29 +677,56 @@ function loadLocal(scope){
 }
 function saveLocal(){ if (!SCOPE) return; try { localStorage.setItem(KEY + ':' + SCOPE, JSON.stringify(S)); } catch(e){ storageOK = false; } }
 function save(){ S.updated = Date.now(); saveLocal(); schedulePush(); }
-/* aplica a ficha a partir de hoje, guardando como os dias passados ficaram */
-function applyFicha(fn, from){
-  from = from || TODAY;
-  if (S.setup){
-    for (let k = S.start > '2026-09-01' ? S.start : '2026-09-01'; k < from; k = addDays(k,1)) if (!S.schedule[k]) S.schedule[k] = sessionIds(k).slice();
-  }
-  const f = fn(), keep = new Set(Object.values(S.schedule).flat());
-  const old = S.plans.filter(p => keep.has(p.id) && !f.plans.some(n => n.id === p.id));
-  // renomeia sessões antigas com o mesmo id, para o histórico continuar apontando para elas
-  S.plans.filter(p => keep.has(p.id) && f.plans.some(n => n.id === p.id)).forEach(p => {
-    const nid = p.id + '_v' + uid(); for (const k in S.schedule) if (k < from) S.schedule[k] = S.schedule[k].map(x => x === p.id ? nid : x);
-    for (const k in S.logs) if (k < from) for (const id in S.logs[k]) if (id.startsWith(p.id+':')){ S.logs[k][nid + id.slice(p.id.length)] = S.logs[k][id]; delete S.logs[k][id]; }
-    old.push(Object.assign({}, p, { id:nid, archived:true }));
+
+/* ---------- períodos ---------- */
+const sortPeriods = () => S.periods.sort((a,b) => a.from < b.from ? -1 : 1);
+const periodAt = k => { let r = null; S.periods.forEach(p => { if (p.from <= k && (!p.to || k <= p.to) && (!r || p.from > r.from)) r = p; }); return r; };
+const periodById = id => S.periods.find(p => p.id === id);
+const periodLabel = p => { if (p.to && monthKey(p.from) === monthKey(p.to) && p.from.slice(8) === '01' && p.to === monthEnd(monthKey(p.to))) return monthName(monthKey(p.from));
+  return 'De '+fmtD(p.from)+(p.to ? ' a '+fmtD(p.to) : ' em diante'); };
+function addPeriod(from, to, week){
+  const out = [];
+  S.periods.forEach(p => {
+    const pEnd = p.to || '9999-12-31', nEnd = to || '9999-12-31';
+    if (pEnd < from || p.from > nEnd){ out.push(p); return; }
+    if (p.from < from) out.push(Object.assign({}, p, { to:addDays(from,-1) }));
+    if (to && pEnd > to) out.push(Object.assign({}, p, { id:'p'+uid(), from:addDays(to,1) }));
   });
-  S.plans = f.plans.concat(old.map(p => Object.assign(p, { archived:true })));
-  S.week = f.week; S.start = from; S.setup = true;
-  for (const k in S.schedule) if (k >= from) delete S.schedule[k];
+  const np = { id:'p'+uid(), from, to:to || '', week:(week || emptyWeek()).map(d => d.slice()) };
+  S.periods = out.concat(np); sortPeriods(); S.setup = true;
+  for (const k in S.schedule) if (k >= from && (!to || k <= to)) delete S.schedule[k];
+  return np;
+}
+/* aplica uma ficha (sessões + semana) num intervalo, sem perder o histórico */
+function applyFicha(fn, from, to){
+  const f = fn(), map = {};
+  f.plans.forEach(np => {
+    const old = planById(np.id);
+    if (old){
+      const nid = np.id + '_v' + uid(); map[np.id] = nid;
+      for (const k in S.schedule) if (k < from) S.schedule[k] = S.schedule[k].map(x => x === np.id ? nid : x);
+      for (const k in S.logs) if (k < from) for (const id in S.logs[k]) if (id.startsWith(np.id+':')){ S.logs[k][nid + id.slice(np.id.length)] = S.logs[k][id]; delete S.logs[k][id]; }
+      old.id = nid; old.archived = true;
+    }
+    S.plans.push(np);
+  });
+  S.periods.forEach(p => { if (p.from < from) p.week = p.week.map(d => d.map(x => map[x] || x)); });
+  addPeriod(from, to, f.week);
+  archiveUnused();
+}
+function archiveUnused(){
+  const used = new Set();
+  S.periods.forEach(p => { if (!p.to || p.to >= TODAY) p.week.forEach(d => d.forEach(x => used.add(x))); });
+  for (const k in S.schedule) if (k >= TODAY) S.schedule[k].forEach(x => used.add(x));
+  const past = new Set(); S.periods.forEach(p => p.week.forEach(d => d.forEach(x => past.add(x))));
+  S.plans.forEach(p => { if (used.has(p.id)) delete p.archived; else if (past.has(p.id) || /_v/.test(p.id)) p.archived = true; });
+  ['nat','hyrox','esteira','pil'].forEach(id => { const p = planById(id); if (p) delete p.archived; });
 }
 
 /* ===================== AGENDA E REGISTROS ===================== */
 const planById = id => S.plans.find(p => p.id === id);
 const livePlans = () => S.plans.filter(p => !p.archived);
-function sessionIds(k){ const a = S.schedule[k] ? S.schedule[k] : (k >= S.start ? S.week[wd(k)] : []); return (a || []).filter(id => planById(id)); }
+function sessionIds(k){ const a = S.schedule[k] ? S.schedule[k] : (periodAt(k) ? periodAt(k).week[wd(k)] : []); return (a || []).filter(id => planById(id)); }
 const sessions = k => sessionIds(k).map(planById);
 const mainSession = k => { const ss = sessions(k); return ss.find(p => p.type === 'gym') || ss.find(p => p.type !== 'warm' && p.type !== 'mob' && p.type !== 'run') || ss.find(p => p.type !== 'warm') || ss[0]; };
 function sessionItems(p){
@@ -790,7 +755,7 @@ const sessDone = (k, p) => { const s = statsOf(k, sessionItems(p)); return !!s &
 const gymSets = p => p.ex.reduce((a,e) => a + (+e.sets || 0), 0);
 function estMin(p){
   const t = tyOf(p);
-  if (t === 'gym') return Math.round(p.ex.reduce((a,e) => a + (+e.sets||0) * (40 + (+e.rest||60)) / 60 + 0.7, 0));
+  if (t === 'gym') return Math.round(p.ex.reduce((a,e) => a + (+e.sets||0) * (40 + (+e.rest||60)) / 60 + 0.7, 0) + 8);
   if (t === 'warm' || t === 'mob') return Math.max(4, p.ex.length * 2);
   if (t === 'run'){ const r = String(p.km||'').split(/[–-]/).map(num).filter(Boolean); const km = r.length ? (r[0] + (r[1]||r[0])) / 2 : 3; return Math.round(km * 6.3); }
   return +p.min || 50;
@@ -809,7 +774,7 @@ function dayMetrics(k){
 function lastFor(name, k){
   const dates = Object.keys(S.logs).filter(d => d < k).sort().reverse();
   for (const d of dates){ for (const id in S.logs[d]){ const e = S.logs[d][id];
-    if (e.n !== name || !e.sets) continue;
+    if (norm(e.n) !== norm(name) || !e.sets) continue;
     const done = e.sets.filter(s => num(s.k) || num(s.r)); if (!done.length) continue;
     const mx = Math.max(...done.map(s => num(s.k)));
     return { d, kg:mx, txt: fmtD(d)+': '+done.length+'× '+(done.map(s => s.r).filter(Boolean)[0] || '?')+(mx ? ' · '+fmt(mx,1)+' kg' : '') };
@@ -825,14 +790,14 @@ function groupsOn(k){
 function groupsPlanned(k){ const g = new Set(); items(k).filter(it => it.kind === 'ex').forEach(it => groupsOfLib(libOf(it.name)).forEach(x => g.add(x))); return g; }
 
 /* ===================== UI ===================== */
-const UI = { tab:'home', month:1, sel:TODAY, sess:null, open:new Set(), xt:{}, editPlan:null, libQ:'', libG:'', libOpen:null, libTo:'', pwOpen:false, meas:false };
+const UI = { tab:'home', month:1, sel:TODAY, sess:null, open:new Set(), xt:{}, editPlan:null, libQ:'', libG:'', libOpen:null, libTo:'', pwOpen:false, meas:false, per:null };
 const MONTHS = (() => { const out = [], d = parseK(TODAY); d.setDate(1); d.setMonth(d.getMonth() - 1);
   for (let i = 0; i < 6; i++){ out.push({ y:d.getFullYear(), m:d.getMonth() }); d.setMonth(d.getMonth() + 1); } return out; })();
 const kOf = (y,m,d) => y+'-'+pad(m+1)+'-'+pad(d);
 const daysIn = (y,m) => new Date(y, m+1, 0).getDate();
 const dayTitle = k => { const m = mainSession(k); return m ? m.title : 'Dia livre'; };
+const firstFrom = () => S.periods.length ? S.periods[0].from : TODAY;
 
-/* detalhes do exercício: Imagem (animação) · Músculo · Descrição */
 function exDetail(name, key){
   const lb = libOf(name); if (!lb.a) return '';
   const tab = UI.xt[key] || 'img', pri = (lb.p||[]).map(m => MUS[m][0]), sec = (lb.s||[]).map(m => MUS[m][0]);
@@ -845,12 +810,18 @@ function exDetail(name, key){
   else if (lb.tip) h += '<div class="tip">💡 '+esc(lb.tip)+'</div>';
   return h;
 }
+function noPeriodCard(k){
+  const ym = monthKey(k);
+  return '<div class="card" style="border-left:4px solid var(--warn)"><div class="lbl">'+esc(monthName(ym))+'</div><div style="font:700 22px \'Barlow Condensed\'">Mês ainda sem ficha</div>'
+    + '<div class="sub">Cadastre a ficha deste mês: copie a do mês anterior ou monte do zero.</div>'
+    + '<div class="row" style="margin-top:10px"><button class="pill pri" data-act="perNew" data-ym="'+ym+'" data-copy="1">Copiar ficha anterior</button><button class="pill" data-act="perNew" data-ym="'+ym+'" data-copy="0">Montar do zero</button></div></div>';
+}
 
 /* ---------- Início ---------- */
 function streak(){
   let n = 0, k = TODAY; const s0 = stats(k);
   if (s0 && s0.done < s0.total) k = addDays(k, -1);
-  for (let i = 0; i < 400; i++){ const s = stats(k); if (s){ if (s.done === s.total) n++; else break; } else if (k < S.start) break; k = addDays(k, -1); }
+  for (let i = 0; i < 400; i++){ const s = stats(k); if (s){ if (s.done === s.total) n++; else break; } else if (k < firstFrom()) break; k = addDays(k, -1); }
   return n;
 }
 function lastTrained(){ const out = {}; for (let i = 0; i <= 30; i++){ const k = addDays(TODAY, -i); groupsOn(k).forEach(g => { if (out[g] == null) out[g] = i; }); } return out; }
@@ -874,16 +845,19 @@ function renderHome(){
     const lb = libOf(firstEx ? firstEx.name : main.name), sets = ss.filter(p => p.type === 'gym').reduce((a,p) => a + gymSets(p), 0), gm = gymMin(TODAY);
     h += '<div class="hero" style="--c1:'+main.color+';--c2:#0b2547"><div class="hanim">'+animSVG(lb.a, lb)+'</div>'
       + '<div class="hl">Hoje · '+WEEK[wd(TODAY)]+'</div><div class="ht">'+esc(main.title)+'</div>'
-      + '<div class="hs">'+ss.filter(p => p.type !== 'warm').map(p => icon(p)+' '+esc(p.tag)).join(' · ')+'</div>'
-      + '<div class="hrow">'+(sets ? '<span>'+sets+' séries</span><span>academia ~'+gm+' min</span>' : '<span>~'+dayMin(TODAY)+' min</span>')+(st ? '<span>'+st.done+'/'+st.total+' feitos</span>' : '')+'</div>'
+      + '<div class="hs">'+ss.map(p => icon(p)+' '+esc(p.tag)).join(' · ')+'</div>'
+      + '<div class="hrow">'+(sets ? '<span>'+sets+' séries</span><span>~'+gm+' min</span>' : '<span>~'+dayMin(TODAY)+' min</span>')+(st ? '<span>'+st.done+'/'+st.total+' feitos</span>' : '')+'</div>'
       + '<div class="hbar"><i style="width:'+pct+'%"></i></div>'
       + '<button class="go" data-act="goDay" data-k="'+TODAY+'">'+(pct === 100 ? '✓ Concluído · ver registro' : pct ? '▶ Continuar' : '▶ Começar')+'</button></div>';
-  } else h += '<div class="card"><div class="lbl">Hoje</div><div style="font:700 26px \'Barlow Condensed\'">Dia livre 😌</div><div class="sub">Sem sessões programadas. Aproveite para recuperar.</div></div>';
+  } else if (!periodAt(TODAY)) h += noPeriodCard(TODAY);
+  else h += '<div class="card"><div class="lbl">Hoje</div><div style="font:700 26px \'Barlow Condensed\'">Dia livre 😌</div><div class="sub">Sem sessões programadas. Aproveite para recuperar.</div></div>';
+  const nx = nextYM(monthKey(TODAY));
+  if (periodAt(TODAY) && !periodAt(nx+'-01') && parseK(TODAY).getDate() >= 15) h += '<div class="alert">📅 '+esc(monthName(nx))+' ainda não tem ficha. <button class="pill sm" data-act="goPlanMonths">Cadastrar</button></div>';
   const ws = weekStart(TODAY); let wDone = 0, wTot = 0, wSets = 0, wKm = 0, wVol = 0;
   h += '<h2>Esta semana</h2><div class="wkstrip">';
   for (let i = 0; i < 7; i++){
     const k = addDays(ws, i), m = mainSession(k), s = stats(k), dm = dayMetrics(k);
-    sessions(k).filter(p => p.type !== 'warm').forEach(p => { wTot++; if (sessDone(k,p)) wDone++; });
+    sessions(k).forEach(p => { wTot++; if (sessDone(k,p)) wDone++; });
     wSets += dm.sets; wKm += dm.km; wVol += dm.vol;
     const ok = s && s.done === s.total;
     h += '<button class="wkd'+(k === TODAY ? ' today' : '')+(ok ? ' ok' : '')+'" data-act="goDay" data-k="'+k+'" aria-label="'+WEEK[i]+': '+esc(m ? m.title : 'livre')+'"><b>'+WEEK_S[i]+'</b><i>'+(ok ? '✅' : m ? icon(m) : '·')+'</i><span>'+esc(m ? m.tag : 'livre')+'</span></button>';
@@ -892,13 +866,13 @@ function renderHome(){
     + '<div class="kpi"><b>'+wSets+'</b><span>séries feitas</span></div><div class="kpi"><b>'+fmt(wKm,1)+'</b><span>km</span></div><div class="kpi"><b>'+fmt(wVol/1000,1)+'</b><span>toneladas</span></div></div>';
   const last = lastTrained(), planned = groupsPlanned(TODAY);
   const col = k => { const g = MUS[k] && MUS[k][1]; const d = last[g]; return d == null ? null : d <= 1 ? '#12a37a' : d === 2 ? '#e8a317' : '#e2504a'; };
-  h += '<h2>Radar 48 h</h2><div class="card"><div class="sub" style="margin:0 0 6px">Quando cada grupo foi treinado pela última vez. A meta é nunca passar de 48 h.</div>'
+  h += '<h2>Radar 48 h</h2><div class="card"><div class="sub" style="margin:0 0 6px">Quando cada grupo foi treinado pela última vez.</div>'
     + '<div class="radwrap"><div>'+musMapColor(col)+'</div><div>'+GROUPS.map(([g]) => radarCell(g, last, planned)).join('')+'</div></div></div>';
   h += '<h2>Próximos dias</h2><div class="card">';
   for (let i = 1; i <= 4; i++){
-    const k = addDays(TODAY, i), m = mainSession(k), ss2 = sessions(k).filter(p => p.type !== 'warm'), gm = gymMin(k);
+    const k = addDays(TODAY, i), m = mainSession(k), ss2 = sessions(k), gm = gymMin(k);
     h += '<button class="nxt" data-act="goDay" data-k="'+k+'"><div class="d"><b style="color:'+(m ? m.color : 'var(--mute)')+'">'+parseK(k).getDate()+'</b><small>'+WEEK_S[wd(k)]+'</small></div>'
-      + '<div class="t"><b>'+esc(m ? m.title : 'Dia livre')+'</b><small>'+(ss2.map(p => icon(p)+' '+esc(p.tag)).join(' · ') || 'Descanso')+(gm > 10 ? ' · academia ~'+gm+' min' : '')+'</small></div></button>';
+      + '<div class="t"><b>'+esc(m ? m.title : periodAt(k) ? 'Dia livre' : 'Sem ficha')+'</b><small>'+(ss2.map(p => icon(p)+' '+esc(p.tag)).join(' · ') || (periodAt(k) ? 'Descanso' : 'Cadastre o mês em Plano'))+(gm > 10 ? ' · ~'+gm+' min' : '')+'</small></div></button>';
   }
   h += '</div>';
   const hist = {};
@@ -922,7 +896,7 @@ function renderSetup(){
 /* ---------- Treinos ---------- */
 function renderTrain(){
   if (!S.setup) return '<h1>Treinos</h1>' + renderSetup();
-  const M = MONTHS[UI.month], n = daysIn(M.y, M.m);
+  const M = MONTHS[UI.month], n = daysIn(M.y, M.m), ym = M.y+'-'+pad(M.m+1);
   let full = 0, planned = 0;
   for (let d = 1; d <= n; d++){ const s = stats(kOf(M.y,M.m,d)); if (s){ planned++; if (s.done === s.total) full++; } }
   let h = '<div class="mhead"><h1>'+MONTH[M.m]+' <span style="font:600 18px \'Barlow Condensed\';color:var(--mute)">'+M.y+'</span></h1>'
@@ -931,23 +905,24 @@ function renderTrain(){
   h += '<div class="dow">'+WEEK_S.map(d => '<span>'+d+'</span>').join('')+'</div><div class="grid">';
   for (let i = 0, off = wd(kOf(M.y,M.m,1)); i < off; i++) h += '<span class="pad"></span>';
   for (let d = 1; d <= n; d++){
-    const k = kOf(M.y,M.m,d), ss = sessions(k).filter(p => p.type !== 'warm'), s = stats(k), m = mainSession(k);
+    const k = kOf(M.y,M.m,d), ss = sessions(k), s = stats(k), m = mainSession(k);
     const cls = (k === UI.sel ? ' sel' : '') + (k === TODAY ? ' today' : ''), hasLog = Object.keys(S.logs[k] || {}).length;
-    if (!ss.length){ h += '<button class="cell empty'+cls+'" data-act="sel" data-k="'+k+'"><span class="dn">'+d+'</span><span class="tg">'+(hasLog ? 'registro' : 'livre')+'</span></button>'; continue; }
+    if (!ss.length){ h += '<button class="cell empty'+cls+'" data-act="sel" data-k="'+k+'"><span class="dn">'+d+'</span><span class="tg">'+(hasLog ? 'registro' : periodAt(k) ? 'livre' : '—')+'</span></button>'; continue; }
     h += '<button class="cell'+cls+(s && s.done === s.total ? ' full' : '')+'" data-act="sel" data-k="'+k+'" style="--c:'+m.color+'" aria-label="Dia '+d+', '+esc(m.title)+'">'
       + '<span class="dn">'+d+'</span><span class="tg">'+esc(m.tag)+'</span><span class="ic">'+ss.map(icon).join('')+'</span>'
       + '<span class="bar"><i style="width:'+(s ? Math.round(100*s.done/s.total) : 0)+'%"></i></span></button>';
   }
-  return h + '</div><section id="detail" aria-live="polite">'+renderDetail()+'</section>';
+  h += '</div>';
+  if (!periodAt(ym+'-15') && !periodAt(ym+'-01')) h += noPeriodCard(ym+'-01');
+  return h + '<section id="detail" aria-live="polite">'+renderDetail()+'</section>';
 }
 function exMeta(it, k){
-  if (it.kind === 'warm') return '<b>'+esc(it.reps || '')+'</b>';
   const e = peek(k, it.id), dn = e && e.sets ? e.sets.filter(s => s.d).length : 0;
   return '<b>'+(e && e.sets ? e.sets.length : it.sets)+' × '+esc(it.reps)+'</b> · ⏱ '+restTxt(it.rest)+(dn ? ' · '+dn+' feita'+(dn>1?'s':'') : '');
 }
 function itemHTML(it, k){
   const key = k + it.id, open = UI.open.has(key), e = peek(k, it.id), done = !!(e && e.done), last = it.kind === 'ex' ? lastFor(it.name, k) : null;
-  let h = '<div class="item'+(done?' done':'')+(open?' open':'')+(it.kind==='warm'?' warm':'')+'"><div class="ih">'
+  let h = '<div class="item'+(done?' done':'')+(open?' open':'')+'"><div class="ih">'
     + '<button class="chk" data-act="done" data-id="'+it.id+'" aria-label="Marcar '+esc(it.name)+' como feito" aria-pressed="'+done+'">'+CHECK+'</button>'
     + '<button class="main" data-act="open" data-id="'+it.id+'" aria-expanded="'+open+'"><span class="nm">'+esc(it.name)+'</span>'
     + '<span class="mt">'+(it.kind === 'cardio' ? (e && (e.km || e.min) ? '<b>'+(e.km ? esc(e.km)+' km' : '')+(e.km && e.min ? ' · ' : '')+(e.min ? esc(e.min)+' min' : '')+'</b>' : 'Meta <b>'+esc(it.km)+' km</b> · toque para registrar')
@@ -985,7 +960,7 @@ function addSessionSelect(act, extra, current){
     + Object.keys(TYPES).map(t => { const ps = livePlans().filter(p => tyOf(p) === t && !current.includes(p.id)); if (!ps.length) return '';
         return '<optgroup label="'+TYPES[t][1]+' '+TYPES[t][0]+'">'+ps.map(p => '<option value="'+p.id+'">'+esc(p.name)+'</option>').join('')+'</optgroup>'; }).join('') + '</select>';
 }
-const EXTRA_T = [['corrida','🏃 Corrida'],['esteira','🏃 Esteira'],['bike','🚴 Bike'],['natacao','🏊 Natação'],['caminhada','🚶 Caminhada'],['outro','⚡ Outro']];
+const EXTRA_T = [['corrida','🏃 Corrida'],['esteira','🏃 Esteira'],['natacao','🏊 Natação'],['hyrox','🔥 Hyrox'],['bike','🚴 Bike'],['caminhada','🚶 Caminhada'],['outro','⚡ Outro']];
 function extraBlock(k){
   const xs = S.extra[k] || [];
   let h = '<div class="card"><div class="lbl">⚡ Cardio extra</div>';
@@ -1007,29 +982,29 @@ function renderDetail(){
   const curIds = new Set(items(k).map(it => it.id));
   const manage = '<div class="card"><div class="lbl">Sessões deste dia</div><div>'
     + ss.map(p => '<span class="stag" style="--c:'+p.color+'">'+icon(p)+' '+esc(p.name)+'<button data-act="dayDel" data-p="'+p.id+'" aria-label="Remover '+esc(p.name)+'">×</button></span>').join('')
-    + '</div><div style="margin-top:8px">'+addSessionSelect('dayAdd','',ids)+'</div><div class="sub" style="font-size:12.5px">Muda só este dia. A ficha semanal fica em Plano.</div></div>';
-  if (!ss.length) return '<div class="dh" style="--c:var(--mute)"><div class="big">'+pad(d)+'</div><div><div class="wd">'+longD(k)+(k===TODAY?' (hoje)':'')+'</div><div class="tt">Dia livre</div></div></div>'
+    + '</div><div style="margin-top:8px">'+addSessionSelect('dayAdd','',ids)+'</div><div class="sub" style="font-size:12.5px">Muda só este dia (ex.: natação ou Hyrox). A semana de cada mês fica em Plano.</div></div>';
+  if (!ss.length) return '<div class="dh" style="--c:var(--mute)"><div class="big">'+pad(d)+'</div><div><div class="wd">'+longD(k)+(k===TODAY?' (hoje)':'')+'</div><div class="tt">'+(periodAt(k) ? 'Dia livre' : 'Sem ficha')+'</div></div></div>'
     + pastLogs(k, curIds) + extraBlock(k) + manage;
   if (!ids.includes(UI.sess)){ const firstOpen = ss.find(p => !sessDone(k,p)); UI.sess = (firstOpen || ss[0]).id; }
   const cur = planById(UI.sess), all = stats(k), main = mainSession(k), its = sessionItems(cur), cs = statsOf(k, its);
   const gsets = ss.filter(p => p.type === 'gym').reduce((a,p) => a + gymSets(p), 0), gm = gymMin(k);
   let h = '<div class="dh" style="--c:'+main.color+'"><div class="big">'+pad(d)+'</div><div><div class="wd">'+longD(k)+(k===TODAY?' (hoje)':'')+'</div>'
-    + '<div class="tt">'+esc(main.title)+'</div><div class="fc">'+(gsets ? gsets+' séries · academia ~'+gm+' min · ' : '~'+dayMin(k)+' min · ')+ss.filter(p=>p.type!=='warm').map(p => icon(p)+' '+esc(p.tag)).join(' + ')+'</div></div></div>'
+    + '<div class="tt">'+esc(main.title)+'</div><div class="fc">'+(gsets ? gsets+' séries · ~'+gm+' min · ' : '~'+dayMin(k)+' min · ')+ss.map(p => icon(p)+' '+esc(p.tag)).join(' + ')+'</div></div></div>'
     + '<div class="prog" style="--c:'+main.color+'"><div class="track"><i style="width:'+Math.round(100*all.done/all.total)+'%"></i></div><span class="ptxt">'+all.done+' de '+all.total+'</span></div>';
   if (ss.length > 1) h += '<div class="stabs" role="tablist">'+ss.map(p => { const s = statsOf(k, sessionItems(p));
     return '<button class="stab'+(p.id===cur.id?' on':'')+(s && s.done===s.total?' ok':'')+'" role="tab" aria-selected="'+(p.id===cur.id)+'" data-act="sess" data-p="'+p.id+'" style="--c:'+p.color+'">'
-      + '<span class="sn1">'+icon(p)+' '+esc(p.type === 'warm' ? 'Aquecimento' : p.tag)+'</span><span class="sn2">'+(s && s.done===s.total ? '✓ concluída' : (s ? s.done+'/'+s.total : ''))+'</span></button>'; }).join('')+'</div>';
+      + '<span class="sn1">'+icon(p)+' '+esc(p.tag)+'</span><span class="sn2">'+(s && s.done===s.total ? '✓ concluída' : (s ? s.done+'/'+s.total : ''))+'</span></button>'; }).join('')+'</div>';
   const sets = tyOf(cur) === 'gym' ? gymSets(cur) : 0;
-  h += '<div style="--c:'+cur.color+'"><div class="shd"><div class="t0">'+icon(cur)+' '+TYPES[tyOf(cur)][0]+'</div><div class="t1">'+esc(cur.type === 'warm' ? cur.name : cur.title)+'</div>'
-    + (cur.type !== 'warm' && cur.title !== cur.name ? '<div class="t2"><b>'+esc(cur.name)+'</b></div>' : '') + (cur.focus ? '<div class="t2">'+esc(cur.focus)+'</div>' : '')
+  h += '<div style="--c:'+cur.color+'"><div class="shd"><div class="t0">'+icon(cur)+' '+TYPES[tyOf(cur)][0]+'</div><div class="t1">'+esc(cur.title)+'</div>'
+    + (cur.title !== cur.name ? '<div class="t2"><b>'+esc(cur.name)+'</b></div>' : '') + (cur.focus ? '<div class="t2">'+esc(cur.focus)+'</div>' : '')
     + '<div class="meta">'+(sets ? '<span class="tagx">'+cur.ex.length+' exercícios</span><span class="tagx">'+sets+' séries</span>' : '')
-    + (cur.type === 'warm' ? '<span class="tagx">antes do treino</span>' : '') + (cur.km ? '<span class="tagx">🎯 '+esc(cur.km)+' km</span>' : '')+'<span class="tagx">~'+estMin(cur)+' min</span></div>'
+    + (cur.km ? '<span class="tagx">🎯 '+esc(cur.km)+' km</span>' : '')+'<span class="tagx">~'+estMin(cur)+' min</span></div>'
     + (cur.note ? '<p>'+esc(cur.note)+'</p>' : '')+'</div>'
     + '<div class="prog"><div class="track"><i style="width:'+Math.round(100*cs.done/cs.total)+'%"></i></div><span class="ptxt">'+cs.done+' de '+cs.total+'</span>'
     + '<button class="pill sm" data-act="allSess">'+(cs.done===cs.total ? 'Desmarcar' : 'Marcar todos')+'</button></div>';
   let g = null;
   its.forEach(it => { const gr = it.grp || ''; if (gr && gr !== g){ g = gr; const n = its.filter(x => x.grp === gr);
-      h += '<div class="grp"><span>'+esc(gr)+'</span><small>'+n.length+' exerc.'+(it.kind === 'ex' ? ' · '+n.reduce((a,x) => a + (+x.sets||0), 0)+' séries' : '')+'</small></div>'; }
+      h += '<div class="grp"><span>'+esc(gr)+'</span><small>'+n.length+' exerc. · '+n.reduce((a,x) => a + (+x.sets||0), 0)+' séries</small></div>'; }
     h += itemHTML(it, k); });
   h += '</div>' + pastLogs(k, curIds);
   h += '<div class="card"><div class="lbl">Como foi o dia</div><div class="sub" style="margin-top:4px">Esforço percebido (1 = leve · 10 = máximo)</div>'
@@ -1039,29 +1014,53 @@ function renderDetail(){
 }
 
 /* ---------- Plano ---------- */
+function curPer(){
+  let p = UI.per && periodById(UI.per);
+  if (!p) p = periodAt(TODAY) || S.periods[S.periods.length-1] || null;
+  if (p) UI.per = p.id;
+  return p;
+}
+function nextMonthToRegister(){
+  const last = S.periods.length ? S.periods[S.periods.length-1] : null;
+  if (!last) return monthKey(TODAY);
+  if (!last.to) return null;
+  return nextYM(monthKey(last.to));
+}
+function renderMonths(){
+  const p = curPer(), nx = nextMonthToRegister();
+  let h = '<h2 id="months">Fichas por mês</h2><div class="card"><div class="sub" style="margin-top:0">Cada mês tem a sua semana de treinos. Escolha o mês para editar ou cadastre o próximo.</div>';
+  if (S.periods.length) h += '<div class="chips">'+S.periods.slice(-6).map(x => '<button class="chip'+(p && x.id === p.id ? ' on' : '')+'" data-act="perSel" data-id="'+x.id+'">'+esc(periodLabel(x))+'</button>').join('')+'</div>';
+  if (nx) h += '<div class="row" style="margin-top:12px"><span style="font-weight:600">Cadastrar '+esc(monthName(nx))+':</span>'
+    + (p ? '<button class="pill sm pri" data-act="perNew" data-ym="'+nx+'" data-copy="1">Copiar de '+esc(periodLabel(p))+'</button>' : '')
+    + '<button class="pill sm" data-act="perNew" data-ym="'+nx+'" data-copy="0">Montar do zero</button></div>';
+  if (p){
+    const tot = p.week.reduce((a,d) => a + d.reduce((b,id) => { const q = planById(id); return b + (q && q.type === 'gym' ? gymSets(q) : 0); }, 0), 0);
+    h += '<div class="lbl" style="margin-top:14px">Semana · '+esc(periodLabel(p))+'</div><div class="sub" style="margin-top:2px">'+fmtD(p.from)+(p.to ? ' a '+fmtD(p.to) : ' em diante')+' · '+tot+' séries por semana</div>';
+    p.week.forEach((ids, i) => {
+      const tm = ids.reduce((a,id) => { const q = planById(id); return a + (q ? estMin(q) : 0); }, 0);
+      h += '<div class="wk"><span>'+WEEK_S[i]+'<br><small class="sub" style="font-weight:400">'+(tm ? '~'+tm+'′' : 'livre')+'</small></span><div>'
+        + ids.map(id => { const q = planById(id); return q ? '<span class="stag" style="--c:'+q.color+'">'+icon(q)+' '+esc(q.name)+'<button data-act="weekDel" data-i="'+i+'" data-p="'+id+'" aria-label="Remover">×</button></span>' : ''; }).join('')
+        + addSessionSelect('weekAdd','data-i="'+i+'"', ids)+'</div></div>';
+    });
+    h += '<div class="row" style="margin-top:12px"><button class="pill sm danger" data-act="perDel" data-id="'+p.id+'">Excluir a ficha deste mês</button></div>';
+  }
+  return h + '</div>';
+}
 function renderPlan(){
   let h = '<h1>Plano</h1>' + renderAccount();
   if (!S.setup) return h + '<h2>Seu treino</h2>' + renderSetup() + renderAdmin();
-  const tot = S.week.reduce((a,d) => a + d.reduce((b,id) => { const p = planById(id); return b + (p && p.type === 'gym' ? gymSets(p) : 0); }, 0), 0);
-  h += '<h2>Ficha semanal</h2><div class="card"><div class="sub" style="margin-top:0">Vale a partir de '+fmtD(S.start)+' · '+tot+' séries por semana. Mudanças aqui valem para os próximos dias.</div>';
-  S.week.forEach((ids, i) => {
-    const gm = ids.reduce((a,id) => { const p = planById(id); return a + (p && (p.type === 'gym' || p.type === 'warm') ? estMin(p) : 0); }, 0);
-    const tm = ids.reduce((a,id) => { const p = planById(id); return a + (p ? estMin(p) : 0); }, 0);
-    h += '<div class="wk"><span>'+WEEK_S[i]+'<br><small class="sub" style="font-weight:400">'+(gm > 10 ? 'acad. ~'+gm+'′' : '~'+tm+'′')+'</small></span><div>'
-      + ids.map(id => { const p = planById(id); return p ? '<span class="stag" style="--c:'+p.color+'">'+icon(p)+' '+esc(p.name)+'<button data-act="weekDel" data-i="'+i+'" data-p="'+id+'" aria-label="Remover">×</button></span>' : ''; }).join('')
-      + addSessionSelect('weekAdd','data-i="'+i+'"', ids)+'</div></div>';
-  });
-  h += '</div><h2>Minhas sessões</h2><div class="card"><div class="sub" style="margin-top:0">Toque para editar exercícios, séries, repetições e descanso.</div>';
+  h += renderMonths();
+  h += '<h2>Minhas sessões</h2><div class="card"><div class="sub" style="margin-top:0">Toque para editar exercícios, séries, repetições e descanso. Mudanças valem para todos os meses que usam a sessão.</div>';
   livePlans().forEach(p => {
     const open = UI.editPlan === p.id;
     h += '<div style="padding:10px 0;border-top:1px solid var(--line)"><button class="plan-h" data-act="editPlan" data-id="'+p.id+'" style="--c:'+p.color+'"><span class="dot"></span><span style="flex:1;min-width:0">'
       + '<span class="pn">'+icon(p)+' '+esc(p.name)+'</span><br><span class="pf">'+esc(p.title)+(p.type === 'gym' ? ' · '+p.ex.length+' exerc. · '+gymSets(p)+' séries' : '')+' · ~'+estMin(p)+' min</span></span>'+CHEV+'</button>'
       + (open ? planEditor(p) : '') + '</div>';
   });
-  h += '<div class="row" style="margin-top:12px">'+[['gym','🏋️ Musculação'],['warm','🧘 Aquecimento'],['run','🏃 Corrida'],['swim','🏊 Natação'],['pil','🤸 Pilates'],['simple','⚡ Outra']]
+  h += '<div class="row" style="margin-top:12px">'+[['gym','🏋️ Musculação'],['run','🏃 Corrida'],['swim','🏊 Natação'],['pil','🤸 Pilates'],['simple','⚡ Outra']]
     .map(([t,n]) => '<button class="pill sm" data-act="newPlan" data-t="'+t+'">+ '+n+'</button>').join('')+'</div></div>';
   h += renderLibrary();
-  h += '<h2>Modelos prontos</h2><div class="card"><div class="sub" style="margin-top:0">Aplicar um modelo troca a ficha a partir de hoje. Seus registros antigos continuam salvos.</div>'
+  h += '<h2>Modelos prontos</h2><div class="card"><div class="sub" style="margin-top:0">Aplicar um modelo cria uma ficha a partir de hoje. Seus registros antigos continuam salvos.</div>'
     + TEMPLATES.map(([id,n,d]) => '<button class="opt" data-act="tplPick" data-id="'+id+'"><div class="oh">📋 '+esc(n)+'</div><div class="od">'+esc(d)+'</div></button>').join('')+'</div>';
   h += renderAdmin();
   return h + '<p class="foot">'+(!storageOK ? 'Este navegador não permite salvar: os registros somem ao fechar.' : ACC && ACC.mode === 'cloud' ? 'Seus dados ficam salvos no aparelho e no Google Drive.' : 'Modo sem conta: os registros ficam só neste aparelho.')+'</p>';
@@ -1074,15 +1073,15 @@ function planEditor(p){
   if (t === 'run') h += F('Meta (km)','km',p.km);
   if (t === 'swim' || t === 'pil' || t === 'simple') h += F('Duração (min)','min',p.min);
   h += '</div>';
-  if (t === 'gym' || t === 'warm' || t === 'mob'){
+  if (t === 'gym'){
     h += '<div class="lbl" style="margin-top:14px">Exercícios</div>';
     p.ex.forEach((e,i) => {
       const lb = libOf(e.name);
       h += '<div class="ex-ed"><input class="inp full" list="libnames" data-ef="name" data-pid="'+p.id+'" data-eid="'+e.id+'" value="'+esc(e.name)+'" placeholder="Exercício">'
         + '<input class="inp" data-ef="reps" data-pid="'+p.id+'" data-eid="'+e.id+'" value="'+esc(e.reps)+'" placeholder="Reps" aria-label="Repetições">'
-        + (t === 'gym' ? '<input class="inp" inputmode="numeric" data-ef="sets" data-pid="'+p.id+'" data-eid="'+e.id+'" value="'+esc(e.sets)+'" aria-label="Séries" placeholder="Sér.">'
-          + '<input class="inp" inputmode="numeric" data-ef="rest" data-pid="'+p.id+'" data-eid="'+e.id+'" value="'+esc(e.rest)+'" aria-label="Descanso em segundos" placeholder="Desc. s">' : '<span></span><span></span>')
-        + '<input class="inp" data-ef="grp" data-pid="'+p.id+'" data-eid="'+e.id+'" value="'+esc(e.grp)+'" placeholder="Bloco (ex.: Complemento)">'
+        + '<input class="inp" inputmode="numeric" data-ef="sets" data-pid="'+p.id+'" data-eid="'+e.id+'" value="'+esc(e.sets)+'" aria-label="Séries" placeholder="Sér.">'
+        + '<input class="inp" inputmode="numeric" data-ef="rest" data-pid="'+p.id+'" data-eid="'+e.id+'" value="'+esc(e.rest)+'" aria-label="Descanso em segundos" placeholder="Desc. s">'
+        + '<input class="inp" data-ef="grp" data-pid="'+p.id+'" data-eid="'+e.id+'" value="'+esc(e.grp)+'" placeholder="Bloco (ex.: Complementos)">'
         + '<div class="ctr"><button data-act="exUp" data-pid="'+p.id+'" data-i="'+i+'" aria-label="Subir">↑</button><button data-act="exDown" data-pid="'+p.id+'" data-i="'+i+'" aria-label="Descer">↓</button><button data-act="exDel" data-pid="'+p.id+'" data-i="'+i+'" aria-label="Excluir" style="color:var(--bad)">✕</button></div>'
         + (lb.p && lb.p.length ? '<div class="full sub" style="margin:0;font-size:12px">'+lb.p.map(m => MUS[m][0]).join(', ')+'</div>' : '') + '</div>';
     });
@@ -1090,13 +1089,12 @@ function planEditor(p){
   }
   return h + '<div class="row" style="margin-top:12px"><button class="pill sm" data-act="dupPlan" data-pid="'+p.id+'">Duplicar</button><button class="pill sm danger" data-act="delPlan" data-pid="'+p.id+'">Excluir sessão</button></div>';
 }
-const WARM_NAMES = new Set(['Gato-vaca','Rotação torácica em quadrupedia','Prancha com toque no ombro',"World's greatest stretch",'Mobilidade 90/90 de quadril','Ponte de glúteo','Hidrante em quadrupedia','Posterior deitado dinâmico','Abertura torácica deitado','Anjo no solo','Afundo com alongamento de iliopsoas','Mobilidade de tornozelo ajoelhado','Postura da criança']);
 function libList(){
-  const q = norm(UI.libQ), names = Object.keys(LIB).filter(n => !['Corrida','Natação','Pilates','Bike'].includes(n));
-  return names.filter(n => (!q || norm(n).includes(q)) && (!UI.libG || (UI.libG === 'warm' ? WARM_NAMES.has(n) : groupsOfLib(LIB[n]).includes(UI.libG) && !WARM_NAMES.has(n)))).sort((a,b) => a.localeCompare(b,'pt-BR'));
+  const q = norm(UI.libQ), names = Object.keys(LIB).filter(n => !['Corrida','Esteira','Natação','Pilates','Hyrox','Gato-vaca','Ponte de glúteo'].includes(n));
+  return names.filter(n => (!q || norm(n).includes(q)) && (!UI.libG || groupsOfLib(LIB[n]).includes(UI.libG))).sort((a,b) => a.localeCompare(b,'pt-BR'));
 }
 function libResults(){
-  const list = libList(), targets = livePlans().filter(p => ['gym','warm','mob'].includes(tyOf(p)));
+  const list = libList(), targets = livePlans().filter(p => tyOf(p) === 'gym');
   if (!list.length) return '<div class="sub">Nenhum exercício encontrado.</div>';
   return list.map(n => { const lb = LIB[n], open = UI.libOpen === n;
     return '<div class="lr"><button data-act="libOpen" data-n="'+esc(n)+'"><span class="ln"><b>'+esc(n)+'</b><small>'+lb.p.map(m => MUS[m][0]).join(', ')+'</small></span>'+(open ? '▴' : '▾')+'</button>'
@@ -1106,10 +1104,9 @@ function libResults(){
         + '</div>' : '') + '</div>'; }).join('');
 }
 function renderLibrary(){
-  return '<h2 id="lib">Biblioteca de exercícios</h2><div class="card"><div class="sub" style="margin-top:0">'+Object.keys(LIB).length+' exercícios com animação da execução e músculos trabalhados.</div>'
+  return '<h2 id="lib">Biblioteca de exercícios</h2><div class="card"><div class="sub" style="margin-top:0">'+libList.call().length+' exercícios com animação da execução e músculos trabalhados.</div>'
     + '<input class="inp" id="libQ" data-lib="q" placeholder="Buscar exercício…" value="'+esc(UI.libQ)+'" style="margin-top:8px">'
-    + '<div class="chips"><button class="chip'+(!UI.libG?' on':'')+'" data-act="libG" data-g="">Todos</button>'+GROUPS.map(([g,n]) => '<button class="chip'+(UI.libG===g?' on':'')+'" data-act="libG" data-g="'+g+'">'+n+'</button>').join('')
-    + '<button class="chip'+(UI.libG==='warm'?' on':'')+'" data-act="libG" data-g="warm">Aquecimento</button></div>'
+    + '<div class="chips"><button class="chip'+(!UI.libG?' on':'')+'" data-act="libG" data-g="">Todos</button>'+GROUPS.map(([g,n]) => '<button class="chip'+(UI.libG===g?' on':'')+'" data-act="libG" data-g="'+g+'">'+n+'</button>').join('')+'</div>'
     + '<div class="libres" id="libres">'+libResults()+'</div></div>';
 }
 
@@ -1211,12 +1208,27 @@ function api(action, data){
 }
 function storeSession(){ try { ACC ? localStorage.setItem(SESSION_KEY, JSON.stringify(ACC)) : localStorage.removeItem(SESSION_KEY); } catch(e){} }
 const isAdmin = () => ACC && ACC.mode === 'cloud' && ACC.user && ACC.user.role === 'admin';
-function adminFicha(){ if (isAdmin() && (S.fv || 0) < FICHA_VER){ applyFicha(FICHA_MAX, TODAY); S.fv = FICHA_VER; return true; } return false; }
+/* conta administradora: aplica a ficha de dezembro. Meses seguintes você cadastra no app.
+   Se janeiro já tinha sido copiado com a grade antiga (Pilates qua/sex), ele é corrigido também. */
+const DEZ_FROM = '2026-12-01', DEZ_TO = '2026-12-31';
+const OLD_DEZ_WEEK = JSON.stringify([['dA'],['dB'],['pil','esteira'],['dC'],['pil','esteira'],['dD'],['dE']]);
+function adminFicha(){
+  if (!isAdmin() || (S.fv || 0) >= FICHA_VER) return false;
+  const first = (S.fv || 0) < 12;
+  const later = S.periods.filter(p => p.from > DEZ_TO).map(p => Object.assign({}, p, { week:p.week.map(d => d.slice()) }));
+  applyFicha(FICHA_DEZ, DEZ_FROM, DEZ_TO);
+  S.periods = S.periods.filter(p => p.from <= DEZ_TO);
+  if (!first){
+    later.forEach(p => { if (JSON.stringify(p.week) === OLD_DEZ_WEEK) p.week = FICHA_DEZ().week; });
+    S.periods = S.periods.concat(later); sortPeriods();
+  }
+  S.fv = FICHA_VER; UI.per = null; return true;
+}
 function enter(acc){
   ACC = acc; storeSession();
   SCOPE = acc.mode === 'local' ? 'local' : acc.user.email;
   S = loadLocal(SCOPE);
-  UI.tab = 'home'; UI.sel = TODAY; UI.sess = null;
+  UI.tab = 'home'; UI.sel = TODAY; UI.sess = null; UI.per = null;
   SYNC.st = acc.mode === 'cloud' ? 'idle' : 'local'; SYNC.ready = acc.mode !== 'cloud';
   Object.assign(AUTH, { mode:'login', step:1, ticket:'', msg:'' });
   render(); window.scrollTo(0,0);
@@ -1466,6 +1478,7 @@ function goDay(k){
 const findItem = id => items(UI.sel).find(x => x.id === id);
 const materialize = k => (S.schedule[k] = sessionIds(k).slice());
 const planOf = t => planById(t.dataset.pid);
+function goMonths(){ UI.tab = 'plan'; render(); const m = document.getElementById('months'); if (m) m.scrollIntoView({ block:'start' }); }
 
 document.addEventListener('click', ev => {
   const t = ev.target.closest('[data-act]'); if (!t || !ACC) return;
@@ -1473,6 +1486,7 @@ document.addEventListener('click', ev => {
   switch (a){
   case 'tab': UI.tab = t.dataset.t; render(); window.scrollTo(0,0); return;
   case 'goDay': goDay(t.dataset.k); return;
+  case 'goPlanMonths': goMonths(); return;
   case 'month': { UI.month = i; const M = MONTHS[i]; UI.sel = TODAY.startsWith(M.y+'-'+pad(M.m+1)) ? TODAY : kOf(M.y,M.m,1); UI.sess = null; render(true); return; }
   case 'sel': UI.sel = t.dataset.k; UI.sess = null; render(true); document.getElementById('detail').scrollIntoView({ behavior:'smooth', block:'start' }); return;
   case 'sess': UI.sess = t.dataset.p; render(true); return;
@@ -1495,21 +1509,30 @@ document.addEventListener('click', ev => {
     (S.extra[k] || (S.extra[k] = [])).push({ id:uid(), t:document.getElementById('cxT').value, km:km || '', min:mn || '' }); break; }
   case 'cxDel': S.extra[k] = (S.extra[k] || []).filter(x => x.id !== id); if (!S.extra[k].length) delete S.extra[k]; break;
   case 'dayDel': materialize(k); S.schedule[k] = S.schedule[k].filter(x => x !== t.dataset.p); break;
+  /* ---- fichas por mês ---- */
+  case 'perSel': UI.per = id; render(true); return;
+  case 'perNew': { const ym = t.dataset.ym, from = ym+'-01', to = monthEnd(ym);
+    const src = t.dataset.copy === '1' ? (curPer() || periodAt(addDays(from,-1)) || S.periods[S.periods.length-1]) : null;
+    if (periodAt(from) && !confirm('Já existe ficha cobrindo '+monthName(ym)+'. Substituir só este mês?')) return;
+    const np = addPeriod(from, to, src ? src.week : emptyWeek()); UI.per = np.id; save(); goMonths(); return; }
+  case 'perDel': { const p = periodById(id); if (!p || !confirm('Excluir a ficha de '+periodLabel(p)+'? Os dias desse período ficam sem treino; os registros já feitos continuam salvos.')) return;
+    for (let d = p.from; d <= (p.to || TODAY) && d < TODAY; d = addDays(d,1)) if (!S.schedule[d]) S.schedule[d] = p.week[wd(d)].slice();
+    S.periods = S.periods.filter(x => x !== p); UI.per = null; break; }
   case 'tplPick': { const tp = TEMPLATES.find(x => x[0] === t.dataset.id);
-    if (S.setup && !confirm('Aplicar "'+tp[1]+'" a partir de hoje? A ficha atual é substituída; seus registros continuam salvos.')) return;
-    applyFicha(tp[3], TODAY); if (tp[0] === 'max' && isAdmin()) S.fv = FICHA_VER; UI.tab = 'home'; save(); render(); window.scrollTo(0,0); return; }
-  case 'tplZero': S.setup = true; S.start = TODAY; UI.tab = 'plan'; save(); render(); window.scrollTo(0,0); return;
-  case 'weekDel': S.week[i] = S.week[i].filter(x => x !== t.dataset.p); break;
+    if (S.setup && !confirm('Aplicar "'+tp[1]+'" a partir de hoje? A semana atual é substituída daqui em diante; seus registros continuam salvos.')) return;
+    applyFicha(tp[3], TODAY, ''); UI.per = null; UI.tab = 'home'; save(); render(); window.scrollTo(0,0); return; }
+  case 'tplZero': addPeriod(TODAY, '', emptyWeek()); UI.tab = 'plan'; save(); render(); window.scrollTo(0,0); return;
+  case 'weekDel': { const p = curPer(); if (!p) return; p.week[i] = p.week[i].filter(x => x !== t.dataset.p); break; }
   case 'editPlan': UI.editPlan = UI.editPlan === id ? null : id; render(true); return;
-  case 'newPlan': { const ty = t.dataset.t, n = { gym:'Novo treino', warm:'Aquecimento', run:'Corrida', swim:'Natação', pil:'Pilates', simple:'Atividade' }[ty];
-    const p = mkPlan({ id:'p'+uid(), type:ty, name:n, title:n, tag:n, color:COLORS[S.plans.length % COLORS.length], focus:'', km: ty === 'run' ? '3–5' : '', min: ['swim','pil','simple'].includes(ty) ? 50 : '', ex:[] });
-    S.plans.push(p); UI.editPlan = p.id; break; }
-  case 'dupPlan': { const p = JSON.parse(JSON.stringify(planOf(t))); p.id = 'p'+uid(); p.name += ' (cópia)'; S.plans.push(p); UI.editPlan = p.id; break; }
-  case 'delPlan': { const p = planOf(t); if (!confirm('Excluir "'+p.name+'"? Ela sai da ficha e dos próximos dias; o histórico continua salvo.')) return;
-    S.week = S.week.map(d => d.filter(x => x !== p.id));
+  case 'newPlan': { const ty = t.dataset.t, n = { gym:'Novo treino', run:'Corrida', swim:'Natação', pil:'Pilates', simple:'Atividade' }[ty];
+    const p = mkPlan({ id:'p'+uid(), type:ty, name:n, title:n, tag:n, color:COLORS[S.plans.length % COLORS.length], focus:'', km: ty === 'run' ? '5–10' : '', min: ['swim','pil','simple'].includes(ty) ? 50 : '', ex:[] });
+    S.plans.push(p); S.setup = true; UI.editPlan = p.id; break; }
+  case 'dupPlan': { const p = JSON.parse(JSON.stringify(planOf(t))); p.id = 'p'+uid(); p.name += ' (cópia)'; delete p.archived; S.plans.push(p); UI.editPlan = p.id; break; }
+  case 'delPlan': { const p = planOf(t); if (!confirm('Excluir "'+p.name+'"? Ela sai das fichas atuais e futuras; o histórico continua salvo.')) return;
+    S.periods.forEach(x => { if (!x.to || x.to >= TODAY) x.week = x.week.map(d => d.filter(y => y !== p.id)); });
     for (const kk in S.schedule) if (kk >= TODAY) S.schedule[kk] = S.schedule[kk].filter(x => x !== p.id);
     p.archived = true; break; }
-  case 'exAdd': { const p = planOf(t); p.ex.push({ id:'e'+uid(), name:'', sets: p.type === 'gym' ? 3 : 1, reps: p.type === 'gym' ? '10–12' : '1 × 10', rest: p.type === 'gym' ? 60 : 0, grp:'' }); break; }
+  case 'exAdd': { const p = planOf(t); p.ex.push({ id:'e'+uid(), name:'', sets:3, reps:'10–12', rest:60, grp:'' }); break; }
   case 'exDel': { const p = planOf(t); if (!confirm('Excluir "'+(p.ex[i].name || 'exercício')+'"?')) return; p.ex.splice(i,1); break; }
   case 'exUp': { const p = planOf(t); if (i > 0) [p.ex[i-1], p.ex[i]] = [p.ex[i], p.ex[i-1]]; break; }
   case 'exDown': { const p = planOf(t); if (i < p.ex.length-1) [p.ex[i+1], p.ex[i]] = [p.ex[i], p.ex[i+1]]; break; }
@@ -1517,8 +1540,7 @@ document.addEventListener('click', ev => {
   case 'libG': UI.libG = t.dataset.g; UI.libOpen = null; render(true); return;
   case 'libOpen': UI.libOpen = UI.libOpen === t.dataset.n ? null : t.dataset.n; document.getElementById('libres').innerHTML = libResults(); kickAnim(); return;
   case 'libAdd': { const sel = t.parentNode.querySelector('select'), p = planById(sel ? sel.value : UI.libTo); if (!p) return;
-    UI.libTo = p.id; const warm = tyOf(p) !== 'gym';
-    p.ex.push({ id:'e'+uid(), name:t.dataset.n, sets: warm ? 1 : 3, reps: warm ? '1 × 10' : '10–12', rest: warm ? 0 : 60, grp:'' });
+    UI.libTo = p.id; p.ex.push({ id:'e'+uid(), name:t.dataset.n, sets:3, reps:'10–12', rest:60, grp:'' });
     save(); t.textContent = '✓ Adicionado'; setTimeout(() => { if (document.body.contains(t)) t.textContent = '+ Adicionar'; }, 1500); return; }
   case 'toggleMeas': UI.meas = !UI.meas; render(true); return;
   case 'addWeight': { const d = document.getElementById('wD').value || TODAY, kg = num(document.getElementById('wK').value);
@@ -1548,7 +1570,7 @@ document.addEventListener('change', ev => {
   if (!ACC) return;
   const t = ev.target, ds = t.dataset || {};
   if (ds.ch === 'dayAdd'){ if (!t.value) return; materialize(UI.sel); S.schedule[UI.sel].push(t.value); UI.sess = t.value; }
-  else if (ds.ch === 'weekAdd'){ if (!t.value) return; S.week[+ds.i].push(t.value); }
+  else if (ds.ch === 'weekAdd'){ if (!t.value) return; const p = curPer(); if (!p) return; p.week[+ds.i].push(t.value); }
   else if (ds.ch === 'pcolor') planById(ds.pid).color = t.value;
   else if (ds.ch === 'libTo'){ UI.libTo = t.value; return; }
   else return;
